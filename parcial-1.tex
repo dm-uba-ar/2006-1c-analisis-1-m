@@ -1,0 +1,81 @@
+\documentclass[a4paper,oneside,11pt]{article}
+%\usepackage[scale=0.8]{geometry}
+\usepackage[emptyfoot]{practicas}
+\usepackage[latin1]{inputenc}
+\usepackage[absolute]{textpos}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Titulo{Primer parcial}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\NN{\mathbb{N}}
+
+\def\ejerciciosSetup{\itemsep2em}
+
+\begin{document}
+
+\begin{textblock*}{2.5cm}(\paperwidth-3.5cm,1in+\topmargin+\headheight)
+%\begin{textblock*}{2.5cm}(1cm,1in+\topmargin+\headheight)
+\def\ej#1{\parbox[c][2.448em][c]{2cm}{#1}}
+\noindent
+\begin{tabular}[t]{|l|}
+        \hline
+\ej1 \\ \hline
+\ej2 \\ \hline
+\ej3 \\ \hline
+\ej4 \\ \hline
+\ej5 \\ \hline\hline
+\ej{} \\ \hline
+\end{tabular}
+\end{textblock*}
+
+\maketitle*
+
+\begin{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función continua y acotada. Mostrar que existe
+$x_0\in\RR$ tal que $f(x_0)=x_0$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Determine $\sqrt[3]7$ con error menor que $10^{-3}$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Analizar la convergencia absoluta y condicional de la serie
+  \[
+  \sum_{n=0}^{\infty} (-1)^n \tan\frac1{n\sqrt n}.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $\alpha\in\RR$ y sea $f:(-\pi,\pi)\to\RR$ la función dada por
+  \[
+  f(x) = 
+    \begin{cases}
+      \vphantom{\Big(}
+      \alpha x, & \text{si $-\pi<x\leq 0$;} \\
+      \dfrac{e^x+e^{-x}-2}{\sin x}, & \text{si $0<x<\pi$.} 
+    \end{cases}
+  \]
+\begin{enumerate}
+\item Mostrar que $f$ es continua cualquiera sea $\alpha$.
+\item Mostrar que existe exactamente un valor de $\alpha$ para el cual $f$ resulta
+derivable.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Para cada $n\in\NN$, consideramos la ecuación
+  \[
+  \frac{x^3}n+x=1.
+  \]
+\begin{enumerate}
+\item Muestre que para cada $n\in\NN$ existe exactamente una raiz
+$a_n$ para esta ecuación.
+\item Muestre que la sucesión $(a_n)_{n\geq1}$ es creciente y acotada.
+\item Determine $\lim\limits_{n\to+\infty}a_n$.
+\end{enumerate} 
+
+\end{ejercicios}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1

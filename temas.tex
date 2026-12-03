@@ -1,0 +1,117 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[12pt]{article}
+\usepackage[latin1]{inputenc}
+\usepackage[nolastpage]{practicas}
+
+\newcommand{\RR}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+
+\Materia{Análisis I}
+\Cuatrimestre{Primer cuatrimestre --- 2006}
+\Titulo{Lista de temas para el examen teórico final}
+
+\renewcommand\thesection{\Roman{section}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+\maketitle
+
+\begin{center}
+El examen final constará de algunos temas\\ 
+de esta lista más algunos problemas.
+\end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Funciones de una variable}
+
+\begin{enumerate}
+
+\item Toda función continua en un intervalo cerrado y acotado $[a, b]$ es
+acotada.
+
+\item Toda función continua en un intervalo cerrado y acotado $[a, b]$
+alcanza su máximo y su mínimo.
+
+\item\begin{enumerate}[(a)]
+  \item Si $f : [a, b] \to \RR$ es tal que $f(a) < 0 < f(b)$, entonces
+  existe $c \in (a, b)$ tal que $f(c) = 0$.
+  \item Corolario: Teorema de valores intermedios.
+\end{enumerate}
+
+\item  Sea $f : (a, b) \to \RR$ es derivable en $x_0 \in (a, b)$  y $x_0$
+es un máximo o un mínimo, entonces $f'(x_0) = 0$.
+
+\item Teorema de Rolle: Si $f : [a, b] \to\RR$ es continua y derivable en
+$(a, b)$ y  $f(a) = f(b)$, entonces existe $c \in (a, b)$ tal que $f'(c) =
+0$.
+
+\item Teorema de Lagrange: Si $f : [a, b] \to\RR$ es continua y derivable
+en $(a, b)$,  entonces existe $c\in (a, b)$ tal que 
+  \[
+  f(b) - f(a)= f'(c)(b - a).
+  \]
+
+\item Teorema de Cauchy: Si $f, g : [a, b] \to \RR$ son continuas y deri-
+vables en $(a, b)$,  existe $c \in(a, b)$ tal que 
+  \[
+  \big(f(b) - f(a)\big)g'(c) = \big(g(b) - g(a)\big)f'(c).
+  \]
+
+\item Fórmula de Taylor y expresión de Lagrange para el resto.
+
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Series}
+
+\begin{enumerate}
+
+\item Criterio de Cauchy o de la raíz.
+
+\item Criterio de D'Alembert o del cociente.
+
+\item Criterio de Leibniz para series alternadas.
+
+\item Existencia del radio de convergencia de una serie de potencias.
+
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Funciones de varias variables}
+
+\begin{enumerate}
+
+\item Si una función es diferenciable en $(x_0, y_0)$, entonces es continua
+en $(x_0, y_0)$.
+
+\item Sea $B$ una bola abierta alrededor del punto $(x_0, y_0)$  tal que
+para todo $(x, y) \in B$ existen las derivadas parciales $\frac{\partial
+f}{\partial x}(x, y)$ y $\frac{\partial f}{\partial y}(x, y)$ y son
+continuas en $(x_0, y_0)$. Entonces $f$ es diferenciable en $(x_0, y_0)$.
+
+\item Teorema del valor medio para funciones diferenciables en varias
+variables.
+
+\item Sea $f : \RR^n\to \RR$ diferenciable en un punto $P \in \RR^n$ y sea
+$v \in R^n$ con $\|v\| = 1$. Entonces $\frac{\partial f}{\partial v} (P)$
+existe y es igual a $\nabla f\cdot v$.
+
+\item Sea $f : \RR^2\to \RR$ tal que todas las derivadas de segundo orden
+existen y son continuas en una bola $B$ alrededor de un punto $P$.
+Entonces $\frac{\partial^2 f}{\partial y\partial x}(P) = \frac{\partial^2
+f}{\partial x \partial y} (P)$.
+
+\item Fórmula de Taylor de segundo orden y expresión del resto en términos
+de las derivadas de tercer orden para una función $C^3$ de dos variables.
+
+\item Si $f : \RR^2\to \RR$ diferenciable en $P$ y $P$ es un extremo local
+de $f$, entonces $\nabla f(P) = 0$.
+
+\item Criterio de la matriz Hessiana para la determinación de extermos de
+funciones de dos variables.
+
+\end{enumerate}
+
+\end{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

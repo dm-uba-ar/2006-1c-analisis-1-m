@@ -1,0 +1,394 @@
+\documentclass[a4paper,oneside,fleqn]{article}
+\usepackage{practicas}
+\usepackage[latin1]{inputenc}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Practica{1}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\abs[1]{\left\lvert#1\right\rvert}
+\renewcommand\epsilon\varepsilon
+\newcommand\dlim{\lim\limits}
+
+\begin{document}
+\maketitle
+
+\begin{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Resolver las siguientes inecuaciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $|x+3|<1$;
+  \item $|x-3|\geq10$;
+  \item $|x|>|x+3|$;
+  \item $|3x-1|<|x-1|$;
+  \item $\abs{\dfrac{x-2}{3x+1}} \leq 1$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Representar los siguientes conjuntos en $\RR$:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\{x:\abs{x-1} < 1, x\notin\ZZ\}$;
+  \item $\{x:\abs{x-3} < \abs{2-x}\}$;
+  \item $\{x:0<x^{2}\leq x^{3}\}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item 
+  \begin{enumerate}
+  \item Mostrar que los siguientes conjuntos no están acotados
+  superiormente:
+    \begin{enumerate}
+    \item $\RR_{>0}$;
+    \item $\{n\in\NN:\exists m\in\NN\text{ con }n=m^{2}\}$.
+    \end{enumerate}
+  \item Mostrar que los siguientes conjuntos no están acotados inferiormente
+    \begin{enumerate}
+    \item $\ZZ$;
+    \item $\{x^{-1}:x<0\}$;
+    \item $\operatorname{Im}(f)$ donde $f(x)=-x^{2}+2x+1$.
+    \end{enumerate}
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Determinar si los siguientes conjuntos poseen supremo, ínfimo,
+m\'aximo y mínimo, y, en caso de poseerlos, calcularlos:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\{n\in\NN:20<n\leq35\}$;
+  \item $\{\frac{(-1)^{n}}{n}:n\in\NN\}$;
+  \item $\{\frac{1}{n}:n\in\NN\}$;
+  \item $\{\frac{2n}{7n-3}:n\in\NN\}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudiar los extremos de los siguientes conjuntos y representarlos en la
+recta real:
+  \begin{enumerate}
+  \item $A=\{x\in\RR:\abs{x+3} + \abs{x-9} > 2\}$;
+  \item $B=\{x\in\RR:\abs{\abs{x+2} - \abs{x-1}} < 1\}$;
+  \item $C=\{x\in\RR:\abs{x^{3}-1} +\abs{2-x^3} = 1\}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Probar que el conjunto $A=\{a\in\QQ:a^2 < 2\}$ no tiene máximo ni
+  supremo en $\QQ$.
+  \item Probar que el conjunto $B=\{a\in\QQ:a^2 > 2\}$ no tiene mínimo ni
+  ínfimo en $\QQ$. 
+  \end{enumerate}
+Sugerencia: en (a) mostrar explícitamente que, dado $a\in A$, existe un elemento
+mayor que $a$ en $A$ y en (b) proceder an\'alogamente.
+
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\sup\,\{\frac{n^{2}}{2^{n}}:n\in\NN\}$;
+  \item $\sup\,\{\frac{\sqrt{n+1}}{10+n}:n\in\NN\}$;
+  \item $\inf\,\{(1+\frac{1}{n})^{n}:n\in\NN\}$;
+  \item $\inf\,\{n^{2}-9n-10:n\in\NN\}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $a\geq0$. Determinar para qué valores de $b$ se verifican cada una
+de las siguientes condiciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $|a+b|=|a|+|b|$;
+  \item $|a+b|<|a|+|b|$;
+  \item $|a-b|=|a|+|b|$;
+  \item $|a-b|<|a|+|b|$;
+  \item $\big||a|-|b|\big|=|a-b|$;
+  \item $\big||a|-|b|\big|<|a-b|$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $0\leq x\leq y$. Probar que $x\leq\sqrt{xy}\leq\frac{x+y}{2}\leq y$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que $\lim_{n\to\infty}\frac{n+1}{n}=1$ y determinar para
+cada $\epsilon>0$ un valor $n_{0}=n_{0}(\epsilon)$ tal que
+$\abs{\frac{n+1}{n}-1} <\epsilon$ si $n>n_{0}.$ Completar la siguiente tabla:
+  \begin{center}
+  \begin{tabular}
+  [c]{c|c|c|c|c}
+  $\epsilon$ & $0,1$ & $0,001$ & $0,00001$ & $10^{-6}$\\\hline
+  $n_{0}$ &  &  &  & 
+  \end{tabular}
+  \end{center}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar usando la directamente la definición que:
+  \begin{enumerate}
+  \item $\displaystyle\lim_{n\to+\infty}\frac{\sin(n^{2}+3n-2)-3}{n}=0$;
+  \item $\displaystyle\lim_{n\to+\infty}\frac{n^{2}+1}{n^{2}-n+4}=1$;
+  \item $\displaystyle\lim_{n\to+\infty}\frac{3n}{2n+5}=\frac{3}{2}$;
+  \item $\displaystyle\lim_{n\to+\infty}\frac{n^{2}-\sin n}{n^{2}+ \cos n}=1$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $f(x)=a_nx^n+\cdots+a_1x+a_0$ y $g(x)=b_m x^m+ \cdots+b_1x$ $+b_0$
+polinomios de grado $n$ y $m$ respectivamente. Suponiendo que $a_n$, $b_m>0$,
+investigar el límite
+  \[
+  \lim_{k\to+\infty}\frac{f(k)}{g(k)}
+  \]
+cuando $n>m$, $n=m$ ó $n<m$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular:
+  \begin{enumerate}
+  \item $\displaystyle\lim_{n\to+\infty}\frac{n^k\sin n!}{n+1}$, si $0\leq k<1$;
+  \item $\displaystyle\lim_{n\to+\infty}
+    \left(\frac{1}{n^2}+ \frac{2}{n^2}+\cdots+\frac{n-1}{n^{2}}\right)$;
+  \item $\displaystyle\lim_{n\to+\infty}
+    \left(\frac{1}{n^3}+\frac{4}{n^3}+\cdots+\frac{(n-1)^2}{n^3}\right)$.
+  \end{enumerate}
+Sugerencia: Usar que $\sum_{i=1}^{n} i=\frac{n(n+1)}{2}$ y
+$\sum_{i=1}^{n} i^2=\frac{n(n+1)(2n+1)}{6}$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudiar la convergencia de la sucesión $(x_n)_{n\in\NN}$ cuando
+$n\to+\infty$ si:
+  \begin{enumerate}
+  \item $\displaystyle x_n=(1-\frac{1}{2})(1-\frac{1}{4})\cdots(1-\frac{1}{2^n})$;
+  \item $\displaystyle x_n=\frac{2}{1}\cdot\frac{3}{3}\cdot\frac{4}{5}\cdot\frac{5}{7}
+          \cdots\frac{n+1}{2n-1}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item La sucesión de \emph{Fibonacci} es la sucesión $(F_n)_{n\in\NN}$
+unívocamente determinada por las condiciones
+  \begin{gather*}
+  F_1 = F_2 = 1; \\
+  F_{n+2}=F_{n+1}+F_n, \qquad\text{si $n\geq0$.}
+  \end{gather*}
+Mostrar que $\lim_{n\to+\infty}F_{n}=+\infty$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Definamos una sucesión $(a_n)_{n\in\NN}$ poniendo $a_1=\alpha\neq0$, y
+  \[
+  a_{n+1} = \frac{2}{a_n}
+  \]
+cualquiera sea $n\in\NN$. ¿Para qué valores de $\alpha$ es $a_{n}$ convergente?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que si la sucesión $(a_n)_{n\in \NN}$ converge, también lo hace
+$(\abs{a_n})_{n\in\NN}$. ¿Qué relación hay entre los límites de ambas
+sucesiones? ¿Vale la implicación recíproca?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sin usar ningún criterio de convergencia, calcule, cuando $r\in\RR^+$,
+  \begin{enumerate}
+    \item $\lim_{n\to\infty}\sqrt[n]{r}$;
+    \item $\lim_{n\to\infty}r^{n}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Sea $(a_{n})_{n\in\NN}$ una sucesión con $a_n\in\RR^+$ cualquiera sea
+  $n\in\NN$, y supongamos que existe $\lim_{n\to\infty}\frac{a_{n+1}}{a_{n}}=l$.
+  Probar que:
+    \begin{enumerate}
+    \item si $l<1$, entonces $\lim_{n\to\infty}a_{n}=0$;
+    \item si $l>1$, entonces $\lim_{n\to\infty}a_{n}=+\infty$;
+    \item $\lim_{n\to\infty}\sqrt[n]{a_{n}}=l$.
+    \end{enumerate}
+  \item Calcular, usando la parte anterior, el límite de las sucesiones con
+  términos dados por:
+    \begin{enumerate}
+    \item $a_{n}=\sqrt[n]{n}$;
+    \item $a_{n}=\sqrt[n]{n!}$;
+    \item $a_{n}=\sqrt[n]{3^{n}+2^{n}}$.
+    \end{enumerate}
+  \item Sea $(a_{n})_{n\in\NN}$ una sucesión con $a_n\in\RR^+$ cualquiera sea
+  $n\in\NN$. Mostrar mediante un ejemplo que puede existir
+  $\lim_{n\to\infty}\sqrt[n]{a_{n}}$ y no existir
+  $\lim_{n\to\infty}\frac{a_{n+1}}{a_{n}}$.\par
+  Sugerencia: considerar $a_{n}=2+(-1)^{n}$. 
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Probar que, si $\abs{x}<1$ y $\alpha\in\RR$, la sucesión $(a_n)_{n\in\NN}$ con término
+general dado por
+  \[
+  a_{n}=\frac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^{n}
+  \]
+tiende a cero cuando $n\to\infty$.
+
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular los límites de las siguientes sucesiones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\frac{(n+3)!-n!}{(n+4)!}$;
+  \item $\displaystyle\frac{n^{4}-n+2^{n}n}{(n^{3}-1)2^{n}}$;
+  \item $\displaystyle\frac{8^{n}-4^{n}}{3^{n}}$;
+  \item $\displaystyle\frac{\sqrt[n]{1+2^{n}+\cdots+n^{n}}}n$;
+  \item $\displaystyle\sqrt[n]{n^{2}+n}$;
+  \item $\displaystyle\frac{\cos(n\pi/2)}{n^{2}(\sqrt{n+1}-\sqrt{n-1})}$;
+  \item $\displaystyle\frac{2+(-1)^{n+1}}{2+(-1)^{n}}$;
+  \item $\displaystyle\frac n{e^{n}}$;
+  \item $\displaystyle\frac{\ln(n)}n$;
+  \item $\displaystyle\left(\frac{\ln(n)}n\right)^{n}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular los límites de las siguientes sucesiones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\left(1-\frac1n\right)^{n}$;
+  \item $\displaystyle n^{\frac{\sin(n)}n}$;
+  \item $\displaystyle\left(n^{4}+n\right)^{1/n^{5}}$;
+  \item $\displaystyle\left(\frac{2n+1}{2n+3}\right)^{\frac{n^{2}+4}{n+1}}$;
+  \item $\displaystyle\left(\frac{\sqrt{n}-2}{\sqrt{n}-5}\right)^{\sin(n)}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Escribir los primeros tres términos de las series dadas por los siguientes
+términos generales:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle u_{n}=\frac1{n(n+1)}$;
+  \item $\displaystyle u_{n}=\frac{n^{3}}{n+1}$;
+  \item $\displaystyle u_{n}=\frac{(n!)^{2}}{(2n)!}$;
+  \item $\displaystyle u_{n}=\frac{(-1)^{n+1}}{n^{2}}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudiar la convergencia de las siguientes series:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{n^{2}+3n-1}{2n^{2}+3}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac n{2^{n}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac1{\sqrt{10n}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{n+1}n$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\left(  \frac n{n+1}\right)  ^{n^{2}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac1{n^{2/3}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{1+n}{3+n^{2}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac1{n^{2}+2n+3}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\sin(\frac1n)$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Demostrar que si $n\in\NN$, es
+  \[
+  1+\frac12+\frac13+\cdots+\frac1n>\ln(n+1)>\frac12+\frac13+\cdots+\frac1{n+1}.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Si para cada $n\in\NN$ es 
+  \[
+  r_{n}=1+\frac12+\frac13+\cdots+\frac1n-\ln(n),
+  \]
+mostrar que la sucesión $(r_{n})_{n\in\NN}$ converge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Hallar la suma de las siguientes series:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n}}{3^{n-2}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac1{(2n-1)(2n+1)}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac1{n(n+1)(n+2)}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{2^{n}+3^{n}}{6^{n}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n}}{6^{n-2}}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Se deja caer una pelota desde una altura de 5 metros. Cada vez que rebota
+en el piso, alcanza una altura de 3/4 partes de la distancia desde la que cayó.
+Calcule la distancia total que habrá recorrido cuando quede en reposo.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Hallar la suma de la serie
+  \[
+  \sum_{n=1}^{\infty}\frac{3n^{2}-4n+2}{n!}.
+  \]
+Sugerencia: descomponer el término general en la forma
+  \[
+  \frac{3n^{2}-4n+2}{n!}=\frac A{n!}+\frac B{(n-1)!}+\frac C{(n-2)!}.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Cuántos primeros términos hay que tomar en las series siguientes para
+que su suma difiera no más que en $1/10^{6}$ de la suma de las series
+correspondientes:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{2^{n}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n}}n$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n!}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+\begin{enumerate}
+  \item ¿Es cierto que si $\sum_{n=1}^{\infty}a_{k}$ y $\sum_{n=1}^{\infty}b_{k}$
+  son dos series divergentes, entonces $\sum_{n=1}^{\infty}a_{k} b_{k}$ es
+  divergente?
+  \item Si $a_{n}>0$ cualquiera sea $n\in\NN$ y $(a_{n})_{n\in\NN}$ es creciente,
+  entonces:
+    \begin{enumerate}
+    \item $\displaystyle\sum_{n=1}^{\infty}a_{n}$ diverge.
+    \item $\displaystyle\sum_{n=1}^{\infty}(-1)^{n}a_{n}$ no converge.
+    \end{enumerate}
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Decir si las siguientes series convergen condicional o absolutamente:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n\cdot2^{n}}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n}}{\ln n}$;
+  \item $\displaystyle\sum_{n=1}^{\infty}(-1)^{n}\frac{n^{2}-2n-1}{n!}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Probar que la serie armónica alternada
+    \[
+    \sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}
+    \]
+  converge condicionalmente.
+  \item Sea $s=\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}$. Reordenemos los términos
+  de la serie de modo que después de un término positivo vayan dos términos
+  negativos:
+    \[
+    1-\frac{1}{2}-\frac{1}{4}+\frac{1}{3}-\frac{1}
+    {6}-\frac{1}{8}+\frac{1}{5}-\frac{1}{10}-\frac{1}{12}
+    +\frac{1}{7}-\frac{1}{14}-\frac{1}{16}+\cdots
+    \]
+  Determinar la expresión del término general de esta serie y
+  demostrar que la serie obtenida converge a
+  $s^{\prime}=\frac{1}{2}s$.
+  \end{enumerate}
+
+\end{enumerate}
+
+\foto{Cauchy}{Augustin Louis Cauchy\\1789--1857, Francia}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1

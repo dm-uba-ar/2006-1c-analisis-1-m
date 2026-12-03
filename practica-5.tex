@@ -1,0 +1,375 @@
+\documentclass[a4paper,oneside,fleqn]{article}
+\usepackage{practicas}
+\usepackage[latin1]{inputenc}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Practica{5}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\abs[1]{\left\lvert#1\right\rvert}
+\newcommand\norm[1]{\left\lVert#1\right\rVert}
+\renewcommand\epsilon\varepsilon
+\newcommand\dlim{\lim\limits}
+
+\begin{document}
+\maketitle
+
+\begin{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Si $x\in\RR^{n}$, ponemos $\norm x=\sqrt{\sum_{i=1}^n {x_i^2}}$.
+\begin{enumerate}
+  \item Muestre que si $x\in\RR ^{n}$, se tiene que
+    \begin{enumerate}
+    \item $\abs{x_i}\leq\norm x$, si $i=1,\dots,n$;
+    \item $\norm x\leq \sqrt n\cdot\max\{\abs{x_{i}}:i=1,...,n\}$;
+    \item $\max\{\abs{x_{i}}:1\leq i\leq n\} \leq \norm x
+           \leq \sqrt{n}\max\{\abs{x_{i}}:1\leq i\leq n\}$.
+    Describa geométricamente esta doble desiguadad.
+    \end{enumerate}
+  \item Usando lo hecho, concluya que:
+    \[
+    \{x\in\RR^{n}:\sqrt{n}\max\abs{x_{i}}<r\}  
+    \subseteq
+    \{x\in\RR^{n}:\norm{x}<r\}
+    \subseteq
+    \{x\in\RR^{n}:\max\abs{x_{i}}<r\}.
+    \]
+  \item Sea $A\subset\RR^n$. Muestre que equivalencia de los siguientes dos
+  enunciados:
+    \begin{enumerate}
+    \item $A$ es abierto;
+    \item cualquiera sea $y\in A$, existe $r>0$ tal que 
+            \[
+            \{x\in\RR ^{n}:\max\abs{x_{i}-y_{i}}<r\} \subseteq A.
+            \]
+    \end{enumerate}
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Muestre que los siguientes subconjuntos de $\RR^{2}$ son abiertos
+    \begin{enumerate}
+    \item $A=\{(x,y)\in\RR^2:1<x^{2}+y^{2}<7\}$;
+    \item $B=\{(x,y)\in\RR^2:2x+y>1\}$;
+    \item $C=\{(x,y)\in\RR^2:x\neq0 \vee y\neq0\}$.
+    \end{enumerate}
+  \item Dé un ejemplo de un conjunto en $\RR^3$ que no sea ni
+  abierto ni cerrado.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Para cada uno de los siguientes conjuntos $A\subset\RR^{3}$,
+calcule $\partial A$, $\bar{A}$, $\bar{A}\setminus A$ y $A\setminus\partial A$:
+  \begin{enumerate}
+  \item $A=\{(x,y,z)\in\RR^3:x^2+y^2+z^2\leq1\}$;
+  \item $A=\{(x,y,z)\in\RR^3:x^2+y^2-z<1\wedge z<2\}$;
+  \item $A=\{(x,y,z)\in\RR^3:x^2+y^2-z<1\wedge x^2+y^2+(z+1)^2<1\}$;
+  \item $A=\{(x,y,z)\in\RR^3:x^2+y^2<1\wedge x^2 +y^2<1/2\}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Determine cuáles de los siguientes subconjuntos de $\RR^2$ son cerrados y
+acotados:
+  \begin{enumerate}
+  \item $K_{1}=B_{1}(0)=\{(x,y)\in\RR^{2}:x^{2}+y^{2}<1\}$;
+  \item $K_{2}=\{(x,y)\in\RR^2:x^2+y^{2}\leq1\}$;
+  \item $K_{3}=\{(x,y)\in\RR^{2}:x>0\wedge y>0\}$;
+  \item $K_{4}=\{(0,\frac{1}{n}):n\in\NN\}$;
+  \item $K_{5}=\{(x,y)\in\RR^{2}:0\leq x\leq1\wedge y=0\}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item En cada uno de los siguientes casos, encuentre una sucesión de puntos
+de $A$ que no posee ninguna subsucesión convergente a un punto de $A$:
+  \begin{enumerate}
+  \item $A=B_{1}(0)\subset\RR^{2}$;
+  \item $A=\{(x,y)\in\RR ^{2}:x>0\wedge y>0\}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Dé el dominio de definición para cada una de las siguientes
+funciones y grafiquelo:
+  \begin{enumerate}
+  \item $\displaystyle f(x,y)=\ln(16-x^{2}-y^{2})(x^{2}+y^{2}-4)$;
+  \item $\displaystyle f(x,y)=\frac{1}{\sqrt{1-x^{2}-y^{2}}}+\sqrt{y-x^{2}}$;
+  \begin{multicols}{2}
+  \item $\displaystyle f(x,y)=\sqrt{6-(2x+3y)}$;
+  \item $\displaystyle f(x,y)=\frac{1}{x}$;
+  \item $\displaystyle f(x,y)=x^{y}$;
+  \item $\displaystyle f(x,y)=\frac{\ln(1-y+x^{2})}{\sin x}$
+  \item $\displaystyle f(x,y)=\int_{x}^{y}\frac{1}{1+t^{2}}\,\mathrm dt$;
+  \item $\displaystyle f(x,y)=\frac{\cos x}{\sqrt{1-x^{2}+y^{2}}}$;
+  \item $\displaystyle f(x,y)=\frac{\sin x^{2}y}{\ln(1-x^{2})}$.
+  \end{multicols}
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Encuentre las curvas de nivel de las siguientes funciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle f(x,y)=x+y$;
+  \item $\displaystyle f(x,y)=x^{2}+y^{2}$;
+  \item $\displaystyle f(x,y)=\sqrt{xy}$;
+  \item $\displaystyle f(x,y)=\frac{y}{x^{2}}$;
+  \item $\displaystyle f(x,y)=x^{2}-y^{2}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudie las superficies de $\RR^{3}$ representadas por las
+siguientes ecuaciones y diga cuáles de estas superficies son la
+gráfica de una función $z=f(x,y)$.
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle z=2x^{2}+y^{2}$;
+  \item $\displaystyle z^{2}=1-x^{2}-\frac{y^{2}}2$;
+  \item $\displaystyle z=\frac1{x^{2}+y^{2}}$;
+  \item $\displaystyle 3x+2y-z=0$;
+  \item $\displaystyle z=x^{2}y^{2}+1$;
+  \item $\displaystyle z^{2}=\frac{x^{2}}2-\frac{y^{2}}3-2$;
+  \item $\displaystyle 6x^{2}+y^{2}-z^{2}=1$;
+  \item $\displaystyle z=\frac y{\sqrt{x}}$, con $x>0$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Encuentre las superficies de nivel de las siguientes funciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle u=x+y+z$;
+  \item $\displaystyle u=x^{2}+y^{2}-z^{2}$;
+  \item $\displaystyle u=x^{2}+y^{2}+z^{2}$;
+  \item $\displaystyle u=x^{2}+2y^{2}$.
+  \end{enumerate}
+\end{multicols}
+
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Usando sólo la definición de límite demuestre que:
+    \begin{enumerate}
+    \item $\displaystyle \lim_{(x,y)\to (1,0)}x+y=1$;
+    \item $\displaystyle \lim_{(x,y)\to (-1,8)}xy=-8$.
+    \end{enumerate}
+  \item Si $\epsilon=1$, $\epsilon=1/100$ ó $\epsilon=\alpha^{2}$, encuentre
+  $\delta>0$ tal que
+    \[
+    \norm{(x,y)-(-1,8)}<\delta\Longrightarrow \abs{xy+8}<\epsilon.
+    \]
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Pruebe que:
+\begingroup
+\columnsep-20pt
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle \lim_{(x,y)\to (7,2)}x^{2}+y^{2}-xy=39$;
+  \item $\displaystyle \lim_{(x,y)\to (0,1)}xe^{xy}=0$;
+  \item $\displaystyle \lim_{(x,y)\to (0,1)}ye^{x}=1$;
+  \item $\displaystyle \lim_{(x,y)\to (0,3)}\sin(x\cos y)=0$;
+  \item $\displaystyle \lim_{(x,y)\to (c,0)}\frac{\sin x^{2}y}{x^{2}-y^{2}}=0$ 
+        si $c\neq0$;
+  \item $\displaystyle \lim_{(x,y)\to (0,3)}\frac{y^{2}+\cos(\pi-x)}{y}
+         =\frac{8}{3}$.
+  \end{enumerate}
+\end{multicols}
+\endgroup
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Sea $f:B_{r}(a,b)\to\RR$ tal que $\lim\limits_{(x,y)\to (a,b)}f(x,y)=0$. 
+  Pruebe que:
+    \[
+    \lim_{(x,y)\to(a,b)}\frac{\sin f(x,y)}{f(x,y)}=1.
+    \]
+  \item Sea $f:B_{r}(a,b)\to\RR $ tal que $\lim\limits_{(x,y)\to (a,b)}f(x,y)=+\infty$. 
+  Pruebe que:
+    \[
+    \lim_{(x,y)\to (a,b)}\frac{\ln f(x,y)}{f(x,y)}=0.
+    \]
+  \item Calcule:
+    \begin{enumerate}
+    \item $\displaystyle \lim_{(x,y)\to (0,0)}\frac{\sin(x^{2}+y^{2})}{x^{2}+y^{2}}$;
+    \item $\displaystyle \lim_{(x,y)\to (0,2)}\frac{\sin xy}x$;
+    \item $\displaystyle \lim_{(x,y)\to (0,0)}(x^{2}+y^{2})\ln(x^{2}+y^{2})$.
+    \end{enumerate}
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Analice la existencia de los límites restringido a los ejes
+coordenados y del límite doble de las siguientes funciones en el origen:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle f(x,y)=\frac{x-y}{x+y}$;
+  \item $\displaystyle f(x,y)=\frac{xy}{x^{2}+y^{2}}$;
+  \item $\displaystyle f(x,y)=\frac1{x^{2}+y^{2}}$;
+  \item $\displaystyle f(x,y)=\frac{\sin x}y$;
+  \item $\displaystyle f(x,y)=\abs{x}^{y}$;
+  \item $\displaystyle f(x,y)=\frac{\sin(x^{2}+y^{2})}{xy+y-x}$;
+  \item $\displaystyle f(x,y)=\frac{\sin(x^{3}+y^{3})}{x^{2}+y^{2}}$;
+  \item $\displaystyle f(x,y)=(x^{2}+y^{2})^{x^{2}y^{2}}$;
+  \item $\displaystyle f(x,y)=\frac{x^{2}y^{2}-x^{2}+1}{x^{2}-y^{2}}$;
+  \item $\displaystyle f(x,y)=\frac1x+\frac1y$;
+  \item $\displaystyle f(x,y)=\frac{xy}{\abs x+\abs y}$;
+  \item $\displaystyle f(x,y)=\frac{x^{2}+y^{2}}{\sqrt{x^{2}+y^{2}+1}-1}$;
+  \item $\displaystyle f(x,y)=x\sin\frac\pi y+y\sin\frac\pi x$;
+  \item $\displaystyle f(x,y)=\sin\frac xy$;
+  \item $\displaystyle f(x,y)=\frac{e^{x(y+1)}-x-1}{\abs{x-y}}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Demuestre que las siguientes funciones tienden a cero si $(x,y)$ se
+aproxima al origen a lo largo de cualquier recta, pero que para ninguna de ellas
+existe el límite cuando $(x,y)\to (0,0)$
+\begin{multicols}{2}
+\begin{enumerate}
+\item $\displaystyle f(x,y)=\frac{x^{4}y^{4}}{(x^{2}+y^{4})^{3}}$;
+\item $\displaystyle f(x,y)=\frac{x^{2}}{x^{2}+y^{2}-x}$;
+\item $\displaystyle f(x,y)=\frac{xy^{2}}{x^{2}+y^{4}}$.
+\end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudie la continuidad de las siguientes funciones en los puntos indicados
+  \begin{enumerate}
+  \item $f(x,y)=\begin{cases}
+                  \frac{x-y}{x^{2}+y^{2}}, & \text{si $(x,y)\neq(0,0)$;}\\
+                  0, & \text{si $(x,y)=(0,0)$;}
+                \end{cases}$\\
+         en $(1,0)$ y $(0,0)$;
+  \item $f(x,y)=\begin{cases}
+                  \abs{y}^{x}(1+x)^{y}, & \text{si $(x,y)\neq(0,0)$ y $x>-1$;}\\
+                  1, & \text{si $(x,y)=(0,0)$;}
+                \end{cases}$\\
+        en $(1,0)$ y $(0,2)$;
+  \item $f(x,y)=\sin(x\cos y)$ en $(1,1)$ y $(0,2)$;
+  \item $f(x,y)=\begin{cases}
+                  x+y, & \text{si $x\neq0$ e $y\neq0$;}\\
+                  1, & \text{en otro caso;}
+                \end{cases}$\\
+        en $(0,0)$ y $(1,1)$;
+  \item $f(x,y)=\begin{cases}
+                1, & \text{si $xy\neq0$;}\\
+                0, & \text{si $xy=0$;}
+                \end{cases}$\\
+        en $(1,0)$ y $(-1,2)$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Consideremos la función $f(x,y)=x\cdot y\cdot\sin\frac1x \sin \frac1y$.
+  \begin{enumerate}
+  \item Calcular su dominio natural.
+  \item Determinar si es posible extenderla a $\RR^{2}$ de modo que resulte continua.
+  \end{enumerate}
+
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%
+\item Encuentre los puntos de discontinuidad de las siguientes funciones:
+\begingroup
+\columnsep-50pt
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle f(x,y)=\ln(x^{2}+y^{2})$
+  \item $\displaystyle f(x,y)=\frac1{1-x^{2}-y^{2}}$
+  \item $\displaystyle f(x,y)=\abs{y}$
+  \item $\displaystyle f(x,y)=\frac{\sin xy}{x-y}$
+  \item $\displaystyle f(x,y)=\frac{xy+1}{x^{2}-y}$
+  \item $\displaystyle f(x,y)=\begin{cases}
+                  \frac{2xy}{x^{2}+y^{2}}, & \text{si $(x,y)\neq(0,0)$;}\\
+                  0, & \text{si $(x,y)=(0,0)$.}
+                \end{cases}$
+  \end{enumerate}
+\end{multicols}
+\endgroup
+
+%%%%%%%%%%%%%%%%%%%%
+\item Demuestre que la función
+  \[
+  f(x,y)=\begin{cases}
+           \frac{2xy}{x^{2}+y^{2}}, & \text{si $(x,y)\neq(0,0)$;}\\
+           0,  & \text{si $(x,y)=(0,0)$;}
+         \end{cases}
+  \]
+es continua respecto de cada una de las variables por separado pero no lo es
+como función de ambas.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudie la continuidad de las siguientes funciones:
+  \begin{enumerate}
+  \item $f(x,y)=(x^{2},e^{x})$;
+  \item $f(x,y)=\left(\frac{\sin(x^{2}+y^{2})}{x^{2}+y^{2}},
+                 \frac{e^{x^{2}+y^{2}}-1}{x^{2}+y^{2}}\right)$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\{(x,y):x\neq0\}\to\RR$ dada por
+  \[
+  f(x,y)=\frac{x^{2}y}{\sqrt{x^{2}+y^{2}}}+\frac{\sin xe^{y}}{2x}.
+  \]
+Si $b\in\RR$, calcule $\lim\limits_{(x,y)\to (0,b)}f(x,y)$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Sea $f:B_{1}(0)\subset\RR ^{2}\to \RR $ dada por
+  $f(x,y)=\frac{1}{1-\norm{(x,y)}}$. Muestre que $f$ es continua y no es acotada.
+  \item Sea $g:B_{1}(0)\subset\RR ^{2}\to \RR $ dada por $g(x,y)=\norm{(x,y)}$.
+  Pruebe que $g$ es continua y acotada pero no alcanza su máximo en $B_{1}(0)$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f(x,y)=\dfrac{\sin(x^2 y)}{\ln(1-x^2)}$
+  \begin{enumerate}
+  \item Encuentre el dominio $D$ de $f$ y grafíquelo.
+  \item Dado $q=(q_1,q_2) \in Fr(D)$. ¿Existe $\lim\limits_{(x,y)\to (q_1,q_2)}f(x,y)$?
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Definimos $F:\RR ^{9}\to \RR $ como
+  \[
+  F(x_{1},x_{2},...,x_{9})=\det\begin{pmatrix}
+                                 x_{1} & x_{2} & x_{3}\\
+                                 x_{4} & x_{5} & x_{6}\\
+                                 x_{7} & x_{8} & x_{9}
+                                \end{pmatrix}.
+  \]
+  \begin{enumerate}
+  \item Sea $a\in\RR^9$. Muestre que si $F(a)\neq0$, entonces hay un entorno $U$ de
+  $a$ tal que si $x\in U$ entonces $F(x)\neq0$.
+
+  \item Concluya que si $a\in\RR^9$ es tal que la matriz 
+    $
+    \begin{pmatrix}
+    a_{1} & a_{2} & a_{3}\\
+    a_{4} & a_{5} & a_{6}\\
+    a_{7} & a_{8} & a_{9}
+    \end{pmatrix}
+    $
+  es inversible, entonces existe un entorno $U$ de $a$ tal que si $x\in U$, 
+  la matriz 
+    $
+    \begin{pmatrix}
+    x_{1} & x_{2} & x_{3}\\
+    x_{4} & x_{5} & x_{6}\\
+    x_{7} & x_{8} & x_{9}%
+    \end{pmatrix}
+    $
+  también lo es.
+  \end{enumerate}
+
+\end{enumerate}
+
+\foto{Euler}{Leonhard Euler\\1707--1783, Suiza}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1

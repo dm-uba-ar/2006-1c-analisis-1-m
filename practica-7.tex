@@ -1,0 +1,444 @@
+\documentclass[a4paper,oneside]{amsart}
+\newcommand{\nombremateria}%
+	{An\'alisis 1}
+\newcommand{\nombrecuatrimestre}%
+	{Primer Cuatrimestre 2005}
+\newcommand{\numeropractica}%
+	{7}
+\newcommand{\titulopractica}%
+	{}
+\usepackage{fancyhdr}
+\thispagestyle{plain}
+\pagestyle{fancy}
+\lhead{\nombrecuatrimestre}
+\chead{\nombremateria\ \ --\ \ Pr\'actica \numeropractica}
+\rhead{P\'agina \thepage/\pageref{ulpag}}
+\cfoot{}
+
+\usepackage{amsmath}
+\usepackage{amsfonts}
+%\usepackage{sw20bams}%
+\setcounter{MaxMatrixCols}{30}%
+\usepackage{amssymb}%
+\usepackage{graphicx}
+
+\begin{document}
+\renewcommand{\baselinestretch}{1.1}
+\LARGE \bf 
+\centerline{\nombremateria}
+\large\sc
+\centerline{\nombrecuatrimestre}
+\centerline{Pr\'actica \numeropractica}
+\centerline{\sc \titulopractica}
+\renewcommand{\baselinestretch}{1}
+\normalsize\rm
+\vskip8pt
+
+\begin{enumerate}
+\item Calcule las derivadas parciales de segundo orden para las siguientes
+funciones, verificando la igualdad de las derivadas parciales mixtas para
+aquellas funciones de clase $C^{2}$:
+
+\begin{enumerate}
+\item $f(x,y)=x^{3}y+e^{xy^{2}}$
+
+\item $f(x,y,z)=ye^{z}+\frac{e^{y}}x+xy\sin(z)$
+
+\item $f(x,y,z)=\sqrt{x^{2}+y^{2}}+\ln(z)$
+
+\item $f(x,y)=x^{2}e^{\frac yx}+y^{2}$
+
+\item $f(x,y)=\arctan(x^{3}-2xy)$
+\end{enumerate}
+
+\item Calcule todas las derivadas de tercer orden para las siguientes funciones:
+
+\begin{enumerate}
+\item $f(x,y,z)=xyz$
+
+\item $f(x,y,z)=e^{xyz}$
+
+\item $f(x,y,z)=\cos(x^{2}+y)-\sin(y^{2}z)$
+
+\item $f(x,y,z)=\left(  x^{2}+y^{2}+z^{2}\right)  ^{-1}$
+\end{enumerate}
+
+\item Pruebe que si $f$ es $C^{3}(\mathbb{R}^{3})$ entonces:
+\[
+\frac{\partial^{3}f}{\partial x^{2}\partial y}=\frac{\partial^{3}f}{\partial
+y\partial x^{2}}=\frac{\partial^{3}f}{\partial x\partial y\partial x}
+\]
+\textquestiondown Cu\'{a}les otras son iguales?
+
+\item Supongamos que $f$ es de clase $C^{2}$ en $\mathbb{R}^{2}$ y que
+$\frac{\partial^{2}f}{\partial x\partial y}(x,y)=0$ $\,\forall(x,y)$. Probar
+que
+\[
+f(x,y)=g(x)+h(y)
+\]
+
+
+\item \thinspace
+
+\begin{enumerate}
+\item Encuentre todas las funciones $f$ tales que $\frac{\partial^{2}%
+f}{\partial x_{i}\partial x_{j}}\equiv0$ en $\mathbb{R}^{3}$ \thinspace
+$\forall i,j=1,2,3.$
+
+\item Encuentre todas las funciones $f$ tales que
+\[
+\frac{\partial^{\left\vert \alpha\right\vert }f}{\partial x^{\alpha}}%
+\equiv0\text{ \thinspace}\forall\alpha=(\alpha_{1},...,\alpha_{n}):\left\vert
+\alpha\right\vert =k(k\in\mathbb{N},\text{fijo})
+\]
+
+\end{enumerate}
+
+\item Sean $f(x,y)=\cos(xy),x(u,v)=u+v,y(u,v)=u-v.$ Calcule $\frac
+{\partial^{2}}{\partial u^{2}}f\left(  x(u,v),y(u,v)\right)  $ y
+$\frac{\partial^{3}}{\partial u\partial y^{2}}f\left(  x(u,v),y(u,v)\right)  $
+
+\begin{enumerate}
+\item Sustituyendo
+
+\item Usando la regla de la cadena.
+\end{enumerate}
+
+\item \textit{\ Laplaciano - Funci\'{o}n arm\'{o}nica}
+
+Se dice que una funci\'{o}n $f:\mathbb{R}^{n}\rightarrow\mathbb{R}$ de clase
+$C^{2}$ satisface la ecuaci\'{o}n de Laplace o bien que es una funci\'{o}n
+arm\'{o}nica en un conjunto abierto $U\subset\mathbb{R}^{n}$ si:
+\[
+\vartriangle f=\frac{\partial^{2}f}{\partial x_{1}^{2}}+...+\frac{\partial
+^{2}f}{\partial x_{n}^{2}}=\nabla^{2}f\equiv0\text{ en }U
+\]
+Verifique que las siguientes funciones son arm\'{o}nicas en $U\subset
+\mathbb{R}^{3}$ abierto. Determine $U$ en cada caso:
+
+\begin{enumerate}
+\item $f(x,y,z)=x^{2}+y^{2}-2z^{2}$
+
+\item $f(x,y,z)=\ln\sqrt{x^{2}+y^{2}}$
+
+\item $f(x,y,z)=\frac1{\sqrt{x^{2}+y^{2}+z^{2}}}$
+
+\item $f(x,y,z)=e^{3x+4}\cos(5z)+4y$
+\end{enumerate}
+
+\item Sean $g:\mathbb{R}\rightarrow\mathbb{R}$ y $f:\mathbb{R}^{3}%
+\rightarrow\mathbb{R}$ dada por $f(x)=g\left(  \left\vert \left\vert
+x\right\vert \right\vert \right)  $. Demuestre que:
+\[
+\vartriangle f(x)=\frac{d^{2}g}{dt}\left(  \left\vert \left\vert x\right\vert
+\right\vert \right)  +\frac{2}{\left\vert \left\vert x\right\vert \right\vert
+}\frac{dg}{dt}\left(  \left\vert \left\vert x\right\vert \right\vert \right)
+\]
+
+
+\item Sean $f,g$ dos funciones $C^{2}$ definidas en un abierto $U\subset
+\mathbb{R}^{2}$ y tales que
+\[
+\frac{\partial f}{\partial x}=-\frac{\partial g}{\partial y}\text{ \ \qquad
+}\frac{\partial f}{\partial y}=\frac{\partial g}{\partial x}
+\]
+Pruebe que $f$ y $g$ son arm\'{o}nicas en $U$.
+
+\item Calcule la f\'{o}rmula de Taylor de segundo orden para las funciones
+dadas en el punto indicado. Escriba la forma de Lagrange del residuo.
+
+\begin{enumerate}
+\item $f(x,y)=\left(  x+y\right)  ^{2}$ \qquad en $(0,0)$
+
+\item $f(x,y)=e^{x+y}$ \qquad en $(0,0)$
+
+\item $f(x,y)=\frac1{x^{2}+y^{2}+1}$ \qquad en $(0,0)$
+
+\item $f(x,y)=e^{(x-1)^{2}}\cos(y)$ \qquad en $(1,0)$
+
+\item $f(x,y)=\sin(xy)$ \qquad en $(1,\pi)$
+
+\item $f(x,y)=e^{x}\sin(y)$ \qquad en $(2,\frac\pi4)$
+
+\item $f(x,y)=\ln(1+xy)$ \qquad en $(2,3)$
+
+\item $f(x,y)=x+xy+2y$ \qquad en $(1,1)$
+
+\item $f(x,y)=x^{y}$ \qquad en $(1,2)$
+
+\item $f(x,y,z)=x+\sqrt{y}+\sqrt[3]{z}$ \qquad en $(2,3,4)$
+\end{enumerate}
+
+\item Utilizando los resultados anteriores calcule $\left(  0.95\right)
+^{2.01}$
+
+\begin{enumerate}
+\item con error menor que $1/200$
+
+\item con error menor que $1/5000$
+\end{enumerate}
+
+\item Obtenga la f\'{o}rmula aproximada
+\[
+\frac{\cos x}{\cos y}=1-\frac{1}{2}(x^{2}-y^{2})
+\]
+para valores suficientemente peque\~{n}os de $\left\vert x\right\vert
+,\left\vert y\right\vert $.
+
+\item \thinspace
+
+\begin{enumerate}
+\item Calcule el polinomio de Taylor de grado 1 centrado en $(1,1)$ de la
+funci\'{o}n $f(x,y)=e^{x^{2}-y^{2}}$
+
+\item Use la parte a) para evaluar $e^{\frac4{10}}$ usando que $\frac
+4{10}=(1+\frac1{10})^{2}-(1-\frac1{10})^{2}$.
+
+Compruebe que el error que cometi\'{o} es menor que $0.3$
+\end{enumerate}
+
+\item Calcule el polinomio de segundo grado que mejor aproxima en el origen a
+la funci\'{o}n $f(x,y)=\sin(x)\sin(y).$
+
+\item Encuentre los puntos cr\'{\i}ticos de las siguientes
+funciones y analice cu\'ales son puntos de ensilladura:
+
+\begin{enumerate}
+\item $f(x,y)=x^{2}-y^{2}$
+
+\item $f(x,y)=x^{3}+y^{3}-3x$
+
+\item $f(x,y)=xy$
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+e^{\frac1{x^{2}y}} & \text{si} & xy\neq0\\
+0 & \text{si} & xy=0
+\end{array}
+\right.  $
+
+En cada caso analice si puede haber extremos que no sean puntos cr\'{\i}ticos.
+Si los hay, encu\'{e}ntrelos.
+\end{enumerate}
+
+\item \thinspace
+
+\begin{enumerate}
+\item Calcule los extremos de $f(x,y)=x^{2}+y^{4}$ y de $g(x,y)=x^{4}+y^{4}$ y
+sus hessianos en dichos puntos.
+
+\item Sea $f$ de clase $C^{2}$ tal que tiene un extremo estricto en
+$a\in\mathbb{R}^{n}$. \textquestiondown Es necesariamente $Hf(a)$ definida
+positiva o negativa?
+\end{enumerate}
+
+\item Sea $f(x,y)=\left(  y-3x^{2}\right)  \left(  y-x^{2}\right)  .$ Pruebe que:
+
+\begin{enumerate}
+\item $(0,0)$ es un punto de ensilladura.
+
+\item $D(Hf(0,0))=0.$
+
+\item $f$ tiene un m\'{\i}nimo relativo en $(0,0)$ sobre cada recta que pase
+por $(0,0)$, es decir, si $g(t)=(at,bt)$ entonces $f\circ g:\mathbb{R}%
+\rightarrow\mathbb{R}$ tiene un m\'{\i}nimo relativo en $0$ para cada
+elecci\'{o}n de $a,b$.
+\end{enumerate}
+
+\item Sea $f:\mathbb{R}^{2}\rightarrow\mathbb{R}$ dada por $f(x,y)=x^{4}%
++y^{4}-2(x-y)^{2}$
+
+\begin{enumerate}
+\item Pruebe que $(0,0)$ es un punto cr\'{\i}tico pero no extremo.
+
+\item Pruebe que $\pm\sqrt{2}(1,-1)$ son m\'{\i}nimos absolutos.
+
+\item \textquestiondown Hay m\'{a}ximos relativos?
+\end{enumerate}
+
+\item Sea $f:\mathbb{R}^{n}\rightarrow\mathbb{R}$ de clase $C^{2}$ no lineal
+tal que $Df(x_{0})\neq0$. Sea $g:\mathbb{R}^{n}\rightarrow\mathbb{R} $ dada
+por:
+\[
+g(x)=f(x)-Df(x_{0})(x)
+\]
+
+
+\begin{enumerate}
+\item Demuestre que $x_{0}$ es un punto cr\'{\i}tico de $g$.
+
+\item Pruebe que $Hf(x_{0})=Hg(x_{0}).$
+
+\item \textquestiondown Qu\'{e} pasar\'{\i}a con $g(x)=f(x)-Df(x_{0}%
+)(x-x_{0})$?
+\end{enumerate}
+
+\item Para las siguientes funciones, encuentre los puntos cr\'{\i}ticos y
+analice cu\'{a}les son m\'{a}ximos, m\'{\i}nimos locales o puntos de ensilladura:
+
+\begin{enumerate}
+\item $f(x,y)=\left(  2x+1-y\right)  ^{2}$
+
+\item $f(x,y)=x^{2}-y^{2}-xy+3x+3y+1$
+
+\item $f(x,y)=10x^{2}+10y^{2}+12xy+2x+6y+1$
+
+\item $f(x,y)=e^{1+x^{2}+y^{2}}$
+
+\item $f(x,y)=\sqrt{x^{2}+y^{2}}+xy$
+
+\item $f(x,y,z)=2x^{2}+2y^{2}+z^{2}-2xy+2xz+2y+1$
+
+\item $f(x)=\frac{1}{1+\left\vert \left\vert x\right\vert \right\vert ^{2}}$,
+\ $x\in\mathbb{R}^{n}$
+
+\item $f(x,y)=\left(  x-y\right)  ^{2}+1+2\left(  x-y\right)  $
+
+\item $f(x,y)=e^{x-y}\left(  x^{2}-2y^{2}\right)  $
+
+\item $f(x,y,z)=xy+z^2$
+
+\item $f(x,y)=x^4+y^4-2(x-y)^2$
+
+\item $f(x,y)=x^2-2xy^2+y^4-y^5$
+%\item $f(x,y,z,u,v)=2xy+2xz+2xu+2xv+2yz+2yu+2yv+2zu+2zv+2uv+2x-3y+5z$
+%
+%\item $f(x,y,z,u,v,w)=x^{2}+y^{2}+2z^{2}+u^{2}+2v^{2}+2w^{2}%
+%+2xy+6xz+2xu+4xv+6xw+2yu+4yv+2zu+4zw+4uv+x-y+26w $
+%
+%\item $f(x,y,z,w)=x^{2}+2xy+6xz+2xw-5y^{2}-10yz-10yw-z^{2}+3w^{2}$
+\end{enumerate}
+
+\item Sea $f:\mathbb{R}^{2}\rightarrow\mathbb{R}$ de clase $C^{2}$ tal que:
+\[
+f(0,1)=0,\nabla f(0,1)=(0,2)\text{ y }Hf(0,1)=\left(
+\begin{array}
+[c]{cc}%
+1 & -1\\
+-1 & 2
+\end{array}
+\right)
+\]
+Si $g:\mathbb{R}^{2}\rightarrow\mathbb{R}$ est\'{a} definida por
+$g(x,y)=3x^{2}y+e^{f(x,y)}-2y$
+
+\begin{enumerate}
+\item Calcule $Hg(0,1)$
+
+\item \textquestiondown Tiene $g$ un extremo relativo en $(0,1)$?
+\end{enumerate}
+
+\item Decida si existen o no, n\'{u}meros reales $a$ y $b$ tales que la
+funci\'{o}n
+\[
+f(x,y)=e^{y^{4}-x^{2}}+a(x-y)+b(x-2)(y-1)
+\]
+tenga un m\'{\i}nimo relativo en el punto $(2,1)$.
+
+
+
+\item Determine los extremos absolutos de $f|_{A}$ en los siguientes casos:
+
+\begin{enumerate}
+\item $f(x,y)=xy(x-y)^{2}$ \qquad$A=\left\{  (x,y)\in\mathbb{R}^{2}%
+/x>0,y>0\right\}  $
+
+\item $f(x,y)=xy(x-y)^{2}$ \qquad$A=\left\{  (x,y)\in\mathbb{R}^{2}%
+/x\geq0,y\geq0\right\}  $
+
+\item $f(x,y)=2x^{2}-xy+y^{2}+7x$ \qquad$A=\left\{  (x,y)\in\mathbb{R}%
+^{2}/\left\vert x\right\vert \leq3,\left\vert y\right\vert \leq3\right\}  $
+
+\item $f(x,y)=2x+4y-x^{2}-y^{2}-3$ \qquad$A=\mathbb{R}^{2}$
+
+\item $f(x,y)=2x+4y-x^{2}-y^{2}-3$ \qquad$A=\left\{  (x,y)\in\mathbb{R}%
+^{2}/\left\vert x\right\vert \leq1,\left\vert y\right\vert \leq1\right\}  $
+\end{enumerate}
+
+\item Se tiene en el plano un cuadrado cerrado (incluyendo el interior) $A$ de
+v\'{e}rtices $\left\{  (-1,0),(1,0),(1,-2),(-1,-2)\right\}  $.
+
+Encuentre los extremos absolutos de la funci\'{o}n
+$f(x,y)=2x-y^{2}$ en el recinto $B$, donde $B$ es el recinto
+$\left\{ (x,y)\in\mathbb{R}^{2}/x^{2}+y^{2}\geq1\right\} \cap A$.
+
+\item Encuentre el punto de la par\'{a}bola $y^{2}=4x$ cuya distancia al
+$(1,0)$ es m\'{\i}nima
+
+\begin{enumerate}
+\item Usando multiplicadores de Lagrange
+
+\item Reduci\'{e}ndolo a trabajar con una funci\'{o}n de una variable.
+\end{enumerate}
+
+\item Encuentre los m\'{a}ximos y m\'{\i}nimos de $f(x,y)=x^{4}+y^{4}%
+-x^{2}-y^{2}+1$ dentro del c\'{\i}rculo unitario y en el borde.
+
+\item Encuentre los m\'{a}ximos y m\'{\i}nimos de $f(x,y)=y+x-2xy$ en el
+interior y en el borde de $R=\left\{  (x,y)\in\mathbb{R}^{2}/\left\vert
+x\right\vert \leq\frac{1}{2}\right\}  .$
+
+\item Encuentre los extremos de $f$ sujetos a las restricciones mencionadas:
+
+\begin{enumerate}
+\item $f(x,y,z)=x-y+z$ \qquad$A=\left\{  (x,y,z)\in\mathbb{R}^{3}/x^{2}%
++y^{2}+z^{2}=2\right\}  $
+
+\item $f(x,y)=\sin(xy)$ \qquad$A=\left\{  (x,y)\in\mathbb{R}^{2}/x^{2}%
++2y^{2}=1\right\}  $
+
+\item $f(x,y)=xy$ \qquad$A=\left\{  (x,y)\in\mathbb{R}^{2}/\frac{\left\vert
+xy\right\vert }{\left\vert xy\right\vert +1}\leq1\right\}  $
+
+\item $f(x,y,z)=x+y+z$ \qquad$A=\left\{  (x,y,z)\in\mathbb{R}^{3}/x^{2}%
+-y^{2}=1,2x+z=1\right\}  $
+\end{enumerate}
+
+\item Resuelva los siguientes problemas geom\'{e}tricos mediante el m\'{e}todo
+de Lagrange:
+
+\begin{enumerate}
+\item Encontrar la distancia m\'{a}s corta desde el punto $(a_{1},a_{2}%
+,a_{3})\in\mathbb{R}^{3}$ hasta el plano de ecuaci\'{o}n $b_{1}x_{1}%
++b_{2}x_{2}+b_{3}x_{3}+b_{0}=0$ donde $(b_{1},b_{2},b_{3})\neq(0,0,0)$.
+
+\item Encontrar el punto sobre la recta de intersecci\'{o}n de los dos planos
+$a_{1}x_{1}+a_{2}x_{2}+a_{3}x_{3}+a_{0}=0$ y $b_{1}x_{1}+b_{2}x_{2}+b_{3}%
+x_{3}+b_{0}=0$ que est\'{e} m\'{a}s cerca del origen.
+
+\item Mostrar que el volumen del mayor paralelep\'{\i}pedo rectangular que
+puede inscribirse en el elipsoide
+\[
+\frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}+\frac{z^{2}}{c^{2}}=1
+\]
+es $8abc/3\sqrt{3}$.
+\end{enumerate}
+
+\item Encuentre la distancia m\'{\i}nima entre la par\'{a}bola $y=x^{2}$ y la
+recta $x-y-2=0$.
+
+\item Encuentre el punto de la superficie $z=xy-1$ m\'{a}s cercano al origen.
+
+\item Siendo $A,B,C$ tres \'{a}ngulos positivos tales que $A+B+C=\pi/2$,
+demuestre que siempre se cumple
+\[
+\sin(A)\sin(B)\sin(C)\leq\frac{1}{8}
+\]
+
+
+\item Un envase cil\'{\i}ndrico debe tener capacidad de un litro.
+\textquestiondown C\'{o}mo debe dise\~{n}arse el envase para minimizar el
+material empleado?
+
+\item Encuentre los puntos m\'{a}s lejanos y cercanos al punto $(0,0,2)$ de la
+esfera de ecuaci\'{o}n
+\[
+x^{2}+(y-1)^{2}+z^{2}=1
+\]
+
+\end{enumerate}
+
+\label{ulpag}
+
+\end{document}

@@ -1,0 +1,658 @@
+\documentclass[a4paper,oneside,fleqn,draft]{article}
+\usepackage{practicas}
+\usepackage[latin1]{inputenc}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Practica{6}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\abs[1]{\left\lvert#1\right\rvert}
+\renewcommand\epsilon\varepsilon
+\newcommand\dlim{\lim\limits}
+
+\begin{document}
+\maketitle
+
+\begin{enumerate}
+\item Calcule las derivadas parciales de las siguientes funciones:
+
+\begin{enumerate}
+\item $f(x,y)=x^{4}+2xy+y^{3}x-1$
+
+\item $f(x,y,z)=ye^{x}+z$
+
+\item $f(x,y)=x^{2}\sin^{2}(y)$
+
+\item $f(x,y)=\sin x$
+
+\item $f(x,y,z)=z(cos(xy)+ln(x^{2}+y^{2}+1))$
+
+\item $f(x,y)=xe^{x^{2}+y^{2}}$
+
+\item $f(x,y)=\int_{x}^{y}e^{\sin t}dt$
+
+\item $f(x,y)=\int_{x}^{x^{2}+y^{2}}e^{t}dt$
+
+\item $f(x,y)=\arctan\frac yx$
+\end{enumerate}
+
+\item Calcule
+
+\begin{enumerate}
+\item $\frac{\partial f}{\partial y}(2,1)$ para $f(x,y)=\sqrt{xy+\frac xy}$
+
+\item $\frac{\partial f}{\partial z}(1,1,1)$ para $f(x,y,z)=\sqrt{x^{2}+z^{2}%
+}+\ln(y)$
+
+\item $\frac{\partial f}{\partial x}(0,0),\frac{\partial f}{\partial
+y}(0,0),\frac{\partial f}{\partial x}(1,1)$ y $\frac{\partial f}{\partial
+y}(1,1),$ para $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac{x^{3}}{x^{2}+y^{2}} & \text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.  $
+\end{enumerate}
+
+\item Dadas las funciones
+\begin{align*}
+f_{1}(x,y)  & =\left\{
+\begin{array}
+[c]{ccc}%
+\frac{xy}{x^{2}+y^{2}} & \text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right. \\
+f_{2}(x,y)  & =\left\vert x\right\vert +\left\vert y\right\vert \\
+f_{3}(x,y)  & =\left\{
+\begin{array}
+[c]{ccc}%
+(x^{2}+y^{2})\sin\left(  \frac{1}{\sqrt{x^{2}+y^{2}}}\right)  & \text{si} &
+(x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.
+\end{align*}
+Demuestre que en el origen
+
+\begin{enumerate}
+\item $f_{1}$ es discontinua aunque existen las derivadas parciales.
+
+\item $f_{2}$ no admite derivadas parciales pero es continua.
+
+\item $f_{3}$ es diferenciable pero sus derivadas parciales son discontinuas.
+\end{enumerate}
+
+\item Estudie la continuidad, existencia de derivadas parciales y
+diferenciabilidad de las siguientes funciones en el origen:
+
+\begin{enumerate}
+\item $f(x,y,z)=\sqrt{\left|  xyz\right|  }$
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+x\sin\left(  4\arctan\left(  \frac yx\right)  \right)  & \text{si} & x\neq0\\
+0 & \text{si} & x=0
+\end{array}
+\right.  $
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac{x^{3}-y^{3}}{x^{2}+y^{2}} & \text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.  $
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac{xy}{\sqrt{x^{2}+y^{2}}}\sin\left(  \frac1{\sqrt{x^{2}+y^{2}}}\right)  &
+\text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.  $
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac xy\sin\left(  \frac1y\right)  & \text{si} & y\neq0\\
+0 & \text{si} & y=0
+\end{array}
+\right.  $
+\end{enumerate}
+
+\item Sea
+\[
+f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac{x^{3}}{x^{2}+y^{2}} & \text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.
+\]
+Muestre que $f$ no es diferenciable en $(0,0)$. Sin embargo, para cualquier
+curva diferenciable $\Phi:\mathbb{R}\rightarrow\mathbb{R}^{2}$ que pase por el
+origen una sola vez, se cumple que $f(\Phi(t))$ es derivable para todo $t$.
+
+
+
+\item Encuentre la ecuaci\'{o}n del plano que pasa por
+$(2,1,0),(3,2,-1),(2,-1,1).$
+
+\item
+\begin{enumerate}
+\item Encuentre dos vectores no paralelos ortogonales a $(-1,1,2).$
+\item Escriba la ecuaci\'{o}n del plano que pasa por el punto $(0,1,2)$ y es
+ortogonal al vector $(1,1,1).$
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item Escriba la ecuaci\'{o}n del plano que pasa por el punto $(a,b,c)$ y es
+ortogonal al vector $(v_{1},v_{2},v_{3}).$
+\item Encuentre la ecuaci\'{o}n de la recta normal al plano de ecuaci\'{o}n
+$6x-2y+4z=0$ que pasa por el punto $(3,1,1).$
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item Encuentre un vector unitario perpendicular a los dos vectores $(1,1,1)$
+y $(3,1,0).$
+\item Encuentre un vector normal al plano que pasa por los puntos $(1,0,1),$
+$(3,4,0)$ y $(1,-1,3).$
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item Sea $f:\mathbb{R}^{2}\rightarrow\mathbb{R}^{3}$ dada por
+\[
+f(x_{1},x_{2})=(x_{1}+x_{2},x_{1}-x_{2},2x_{1}+3x_{2})
+\]
+\begin{enumerate}
+\item Verifique que $f$ es una transformaci\'{o}n lineal y calcule
+su matriz asociada. \item Calcule la matriz de la diferencial
+$Df(x)$. \item \textquestiondown Qu\'{e} relaci\'{o}n hay entre
+estas dos matrices?
+\end{enumerate}
+\item Muestre que lo ocurrido en el item anterior vale para
+cualquier transformaci\'{o}n lineal
+$f:\mathbb{R}^{n}\rightarrow\mathbb{R}^{m}.$
+\end{enumerate}
+
+\item Sean $F:\mathbb{R}^{2}\rightarrow\mathbb{R}^{3}$ y $G:\mathbb{R}%
+^{3}\rightarrow\mathbb{R}^{4}$ las transformaciones lineales dadas por
+\begin{align*}
+F(x_{1},x_{2})  & =(2x_{1},x_{1}+x_{2},7x_{1}-x_{2})\\
+G(x_{1},x_{2},x_{3})  & =(x_{1}-x_{3},x_{1}-4x_{2},2x_{1}-x_{2}+x_{3},5x_{2})
+\end{align*}
+
+
+\begin{enumerate}
+\item Calcule las matrices asociadas a $F$ y a $G.$
+
+\item Calcule $G\circ F:\mathbb{R}^{2}\rightarrow\mathbb{R}^{4}$ y su matriz
+asociada, \textquestiondown qu\'{e} relaci\'{o}n hay entre \'{e}sta y las
+halladas en a)? Justifique la respuesta.
+\end{enumerate}
+
+\item Dada la transformaci\'{o}n lineal $T:\mathbb{R}^{2}\rightarrow
+\mathbb{R}$ definida por $T(x,y)=2x-3y$
+
+\begin{enumerate}
+\item Calcule la ecuaci\'{o}n del plano $Graf(T).$
+
+\item Encuentre un sistema de generadores de dicho plano.
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item Encuentre una transformaci\'{o}n lineal $f:\mathbb{R}^{2}\rightarrow
+\mathbb{R}$ cuyo gr\'{a}fico sea el plano
+\[
+\pi=\{(x,y,z)\in:\mathbb{R}^{3}:x+y+z=0\}
+\]
+\item De la matriz en la base can\'{o}nica asociada a la $f$ hallada en a).
+\end{enumerate}
+
+\item Si se corta la esfera $x^{2}+y^{2}+z^{2}=1$ con el plano de ecuaci\'{o}n
+$y=0$ se obtiene una circunferencia. De la parametrizaci\'{o}n de la recta
+tangente a dicha circunferencia en el punto $(1,0,0)$ y en el punto $\left(
+\frac{\sqrt{2}}{2},0,\frac{\sqrt{2}}{2}\right)  $.
+
+\item Estudie la diferenciabilidad de las siguientes funciones en los puntos
+indicados y escriba la ecuaci\'{o}n del plano tangente cuando \'{e}ste exista.
+
+\begin{enumerate}
+\item $f(x,y)=xy+1-\sin\left(  \frac{x^{2}}{2}\right)  $ en $\left(
+1,5\right)  $ y en $\left(  2,2\right)  $.
+
+\item $f(x,y)=x^{1/4}y^{1/4}$ en $\left(  0,0\right)  $ y en $\left(
+16,1\right)  $.
+
+\item $f(x,y)=\frac{x}{y}$ en $\left(  x_{0},y_{0}\right)  $ con $y_{0}\neq0$.
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+(x^{2}+y^{2})\sin\left(  \frac{1}{x^{2}+y^{2}}\right)  & \text{si} &
+(x,y)\neq(0,0)\\
+1 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.  $ en $(0,0)$ y en $(1,0).$
+
+\item $f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac{x^{2}-y^{2}}{x^{2}+y^{2}} & \text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.  $ en $(0,0)$ y en $(-1,1).$
+\end{enumerate}
+
+\item Calcule $DF(x)$ para las siguientes funciones:
+
+\begin{enumerate}
+\item $F:\mathbb{R}^{2}\rightarrow\mathbb{R}^{2},$ $F(x,y)=(x,y)$
+
+\item $F:\mathbb{R}^{2}\rightarrow\mathbb{R}^{3},$ $F(x,y)=(xe^{y}+\cos
+y,x,x+e^{y})$
+
+\item $F:\mathbb{R}^{3}\rightarrow\mathbb{R}^{2},$ $F(x,y,z)=(x+e^{z}%
++y,yx^{2})$
+
+\item $F:\mathbb{R}^{n}\rightarrow\mathbb{R},$ $F(x)=\left\vert \left\vert
+x\right\vert \right\vert ^{2}$
+\end{enumerate}
+
+\item Calcule el gradiente de $f$ para
+
+\begin{enumerate}
+\item $f(x,y,z)=\sqrt{x^{2}+y^{2}}+z^{2}$
+
+\item $f(x,y,z)=xy+xz+yz$
+
+\item $f(x,y,z)=\frac{1}{x^{2}+y^{2}+z^{2}}$
+\end{enumerate}
+
+\item Calcule los \'{a}ngulos formados por el gradiente de la funci\'{o}n
+$f(x,y)=x^{\sqrt{3}}+y$ en el punto $(1,1)$ y los ejes de coordenadas.
+
+
+\item
+
+Grafique las siguientes curvas en el plano o el espacio segu\'n
+corresponda
+\begin{enumerate}
+\item $\sigma(t)=(1,1,t)$
+\item $\sigma(t)=(1,1,t^2)$
+\item $\sigma(t)=(\cos(t),\mbox{sin}(t),t)$
+\item $\sigma(t)=(t-\mbox{sen}(t),1-\cos(t))$
+\item $\sigma(t)=(\cos(2t),\mbox{sen}(2t))$
+\end{enumerate}
+
+\item
+Determinar los vectores velocidad y aceleraci\'on y la ecuaci\'on
+de las rectas tangentes a las siguientes curvas en $t_0$
+\begin{enumerate}
+\item $\sigma(t)=(6t,3t^2,t^3),\ \ t_0=0$
+\item $\sigma(t)=(\cos^2(t),3t-t^3,t),\ \ t_0=0$
+\item $\sigma(t)=(\mbox{sen}(3t),\cos(3t),2t),\ \ t_0=1$
+\end{enumerate}
+
+\item
+Encuentre curvas $\sigma$ que representen los siguientes conjuntos
+o trayectorias.
+
+\begin{enumerate}
+\item
+$\{(x,y)/ y=e^x\}$
+\item
+$\{(x,y)/ 4x^2+y^2=1\}$
+\item
+$\{(x,y,z)/ x^2+y^2+(z-1)^2=1, \ z=x^2+y^2,\ z\neq 0\}$
+\end{enumerate}
+
+\item Sean $f(u,v,w)=u^{2}+v^{3}+wu$ y $g(x,y)=x\sin y$. Dadas
+\[
+u(t)=t^{2}+1,v(t)=\sin t,w(t)=t-1\text{ y }x(t)=\sin t,y(t)=t
+\]
+caclule
+\[
+\frac{d}{dt}f\left(  u(t),v(t),w(t)\right)  \text{ y }\frac{d}{dt}g\left(
+x(t),y(t)\right)
+\]
+
+
+\begin{enumerate}
+\item usando la regla de la cadena
+
+\item sustituyendo
+\end{enumerate}
+
+\item Sean $f(u,v)=e^{uv}\sin(u^{2}+v^{2}),g(u,v,w)=\ln(u^{2}+v^{2}+w^{2}+1).$
+Dadas
+\[
+u(x,y)=x+y,v(x,y)=xy,w(x,y)=x-y+1
+\]
+calcule las derivadas parciales de las funciones
+\[
+f\left(  u(x,y),v(x,y)\right)  \text{ y }g\left(  u(x,y),v(x,y),w(x,y)\right)
+\]
+
+
+\begin{enumerate}
+\item usando la regla de la cadena
+
+\item sustituyendo
+\end{enumerate}
+
+\item Calcule las derivadas parciales de las siguientes funciones:
+
+\begin{enumerate}
+\item $f(x,y)=\int_{0}^{2y}x^{2}z+z^{3}dz$
+
+\item $f(x,y)=\int_{\sqrt{x}}^{x}\sin(xyz)dz$
+
+\item $f(x,y,z)=\int_{5}^{x+2y}\sin(x^{2}+yz+t)dt$
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item[a)] \textquestiondown Para qu\'{e} valores de
+$p\in\mathbb{R}_{>0}$ es
+\[
+f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+(x^{2}+y^{2})^{p}\sin\left(  \frac{1}{x^{2}+y^{2}}\right)  & \text{si} &
+(x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.
+\]
+diferenciable en $\mathbb{R}^{2}$?\textquestiondown Para qu\'{e}
+valores de $p$ es $f$ de clase $C^{1}$? \item[b)] La funci\'on $f$
+se puede escribir como $g(x^2+y^2)$ con $g(t)=t^p
+\mbox{sen\;}\frac1t$ si $t>0$ y $g(0)=0$. >Qu\'e conclusiones se
+obtienen si se estudia la diferencibilidad de $g$?
+\end{enumerate}
+
+\item Sean $f,g,h:\mathbb{R}\rightarrow\mathbb{R}$ derivables y $G:\mathbb{R}%
+^{2}\rightarrow\mathbb{R}$ diferenciable. Calcule las derivadas parciales de
+las siguientes funciones:
+
+\begin{enumerate}
+\item $F(x,y)=G\left(  f(x)g(y),f(x)h(y)\right)  $
+
+\item $F(x,y)=G(x^{y},y^{x})$ \quad$(x,y>0)$
+
+\item $F(x,y)=G(x,G(x,y))$
+
+\item $F(x,y)=f(x)^{g(y)}$ \quad(si $f(x)>0$ para todo $x\in\mathbb{R})$
+
+\item $F(x,y)=G\left(  \int_{x}^{f(y)}h(t)dt,g(y)\right)  $
+\end{enumerate}
+
+\item Usando la expresi\'{o}n
+\[
+z=f(x_{0},y_{0})+\nabla f(x_{0},y_{0})(x-x_{0},y-y_{0})
+\]
+para una funci\'{o}n $f$ adecuada, aproxime $\left(  0,99e^{0,2}\right)  ^{8}$.
+
+\item Calcule la derivada direccional de $f$ en $x_{0}$ en la direcci\'{o}n
+$v$ siendo:
+
+\begin{enumerate}
+\item $f(x,y)=\sin x\cos y$ \qquad$x_{0}=(1,1)$ \qquad$v=\left(  \frac
+{\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right)  $
+
+\item $f(x,y)=x^{4}+\ln(xy)$ \qquad$x_{0}=(e,1)$ \qquad$v=\left(  \frac
+{1}{\sqrt{5}},\frac{1}{\sqrt{5}}\right)  $
+
+\item $f(x,y,z)=e^{z}(xy+z^{2})$ \qquad$x_{0}=(0,1,0)$ \qquad$v=\left(
+0,\frac{\sqrt{2}}{2},-\frac{\sqrt{2}}{2}\right)  $
+
+\item $f(x,y,z)=y+yz+zxy$ \qquad$x_{0}=(1,1,1)$ \qquad$v=\left(  \frac
+{\sqrt{3}}{3},-\frac{\sqrt{3}}{3},-\frac{\sqrt{3}}{3}\right)  $
+
+\item $f(x,y,z)=x^{2}+y^{2}+z^{2}$ \qquad$x_{0}=(1,1,1)$ \qquad$v=\left(
+\frac{\sqrt{3}}{3},\frac{\sqrt{3}}{3},\frac{\sqrt{3}}{3}\right)  $
+
+\item $f(x,y,z)=x^{yz}$ \qquad$x_{0}=(e,e,0)$ \qquad$v=\left(  \frac{12}%
+{13},\frac{3}{13},\frac{3}{13}\right)  $
+
+Si $f$ es diferenciable en $x_{0}$ verificar que la derivada calculada
+coincide con $\nabla f(x_{0})\cdot v$.
+\end{enumerate}
+
+\item Dada la superficie $S=\left\{  (x,y,z)\in\mathbb{R}^{3}:x^{2}%
++y^{2}+z^{2}=1\right\}  .$ Muestre que el vector $v=\left(  0,\frac{\sqrt{2}%
+}{2},\frac{\sqrt{2}}{2}\right)  $ es normal a la superficie $S$ en el punto
+$\left(  0,\frac{\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right)  $ e interprete este
+hecho geom\'{e}tricamente.
+
+\item Sea $f(x,y)=x^{1/3}y^{1/3}$
+
+\begin{enumerate}
+\item Usando la definici\'{o}n de derivada direccional, muestre que
+\[
+\frac{\partial f}{\partial x}(0,0)=\frac{\partial f}{\partial y}(0,0)=0
+\]
+y que $\pm e_{1},\pm e_{2}$ son las \'{u}nicas direcciones para las cuales
+existe la derivada direccional en el origen.
+
+\item Muestre que $f$ es continua en $(0,0)$.
+
+\item \textquestiondown Es $f$ diferenciable en $(0,0)$?
+\end{enumerate}
+
+\item Sean $f,g:\mathbb{R}^{n}\rightarrow\mathbb{R}$ diferenciables en
+$x_{0}\in\mathbb{R}^{n}$. Demuestre que la funci\'{o}n definida por
+$h(x)=f(x)g(x)$ es diferenciable en $x_{0}$ y
+\[
+\nabla h(x_{0})=f(x_{0})\nabla g(x_{0})+g(x_{0})\nabla f(x_{0})
+\]
+\textquestiondown Qu\'{e} relaci\'{o}n existe entre las derivadas
+direccionales de $h$ en $x_{0}$ en la direcci\'{o}n $v(\left\vert \left\vert
+v\right\vert \right\vert =1)$ y las derivadas direccionales de $f$ y $g$ en
+$x_{0}$ en la misma direcci\'{o}n?
+
+\item Muestre que la derivada direccional de $f$ en el punto
+$(x_{0},y_{0})$ en la direcci\'{o}n $-v$ (recordar que $\left\vert
+\left\vert v\right\vert \right\vert =1$) es igual a la derivada
+direccional de $f$ en $(x_{0},y_{0})$ en la direcci\'{o}n de $v$
+pero con el signo opuesto, o sea
+\[
+-\ {\dfrac{\ \partial f\ }{\partial v}}(x_{0})=\frac{\partial
+f}{\partial(-v)}(x_{0})
+\]
+
+
+\item
+\begin{enumerate}
+\item Pruebe que si $f:\mathbb{R}^{n}\rightarrow\mathbb{R}$ es
+diferenciable y tal que para alg\'{u}n $v,\left\vert \left\vert
+v\right\vert \right\vert =1$ se cumple que $Df(x)\cdot v=0$, para
+todo $x\in\mathbb{R}^{n}$, entonces en cada recta que lleve la
+direcci\'{o}n de $v,f$ ser\'{a} constante. \item Construya
+ejemplos de lo demostrado anteriormente para $n=2$ y
+$v=(1,0),(0,1)$ y $\left(
+\frac{\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right)  $.
+\end{enumerate}
+
+\item Calcule las derivadas direccionales de $f$ en el origen en cualquier
+direcci\'{o}n $v,\left\vert \left\vert v\right\vert \right\vert =1$, siendo
+\[
+f(x,y)=\left\{
+\begin{array}
+[c]{ccc}%
+\frac{xy^{2}}{x^{2}+y^{2}} & \text{si} & (x,y)\neq(0,0)\\
+0 & \text{si} & (x,y)=(0,0)
+\end{array}
+\right.
+\]
+
+
+\item Calcule ecuaci\'{o}n del plano tangente y de la recta normal, cuando
+existan, a las superficies dadas en los puntos indicados
+
+\begin{enumerate}
+\item $x^{10}y-\cos(z)x+7=0$ \qquad$x_{0}=(7,0,0)$
+
+\item $xy-z\ln(y)+e^{xy}=1$ \qquad$x_{0}=(0,1,1)$
+
+\item $xy\sin(y)+ze^{xy}-z^{2}=0$ \qquad$x_{0}=(4,0,1)$
+
+\item $\cos(x)\cos(y)e^{z}=0$ \qquad$x_{0}=(\pi/2,1,0)$
+\end{enumerate}
+
+\item Dada una funci\'{o}n $f:\mathbb{R}^{2}\rightarrow\mathbb{R}$
+diferenciable en $(x_{0},y_{0})$ y $h:\mathbb{R}^{3}\rightarrow\mathbb{R}$
+definida por $h(x,y,z)=f(x,y)-z$, vea qu\'{e} relaci\'{o}n existe entre el
+plano tangente al gr\'{a}fico de $f$ en $(x_{0},y_{0})$ y el plano tangente a
+una superficie de nivel de $h$ en $\left(  x_{0},y_{0},f(x_{0},y_{0})\right)
+$.
+
+\item Encuentre los planos tangentes a la superficie
+$$
+	S=\left\{ (x,y,z)\in\mathbb{R}^{3}:x^{2}+2y^{2}+3z^{2}=21\right\}
+$$
+que sean paralelos al plano $\Pi:x+4y+6z=8$.
+
+\item Encuentre la direcci\'{o}n en que la funci\'{o}n $z=x^{2}+xy$ crece
+m\'{a}s r\'{a}pidamente en el punto $(1,1)$.\textquestiondown Cu\'{a}l es la
+magnitud $\left\vert \left\vert \nabla z\right\vert \right\vert $ en esta
+direcci\'{o}n? Interprete geom\'{e}tricamente esta magnitud.
+
+\item Si $h(x,y)=2e^{-x^{2}}+e^{-3y^{2}}$ denota la altura de una monta\~{n}a
+en la posici\'{o}n $(x,y)$.\textquestiondown En qu\'{e} direcci\'{o}n desde
+$(1,0)$ deber\'{\i}a uno comenzar a caminar para escalar m\'{a}s r\'{a}pido?
+
+\item
+\begin{enumerate}
+\item Muestre que si $\nabla f(x_{0})\neq0$ entonces $-\nabla f(x_{0})$ apunta
+en la direcci\'{o}n a lo largo de la cual $f$ decrece m\'{a}s
+r\'{a}pidamente.
+\item Una distribuci\'{o}n de temperaturas en el plano est\'{a} dada por la
+funci\'{o}n $f(x,y)=10+6\cos(x)\cos(y)+4\cos(3y)$. En el punto $(\pi/3,\pi/3)$
+encuentre las direcciones de m\'{a}s r\'{a}pido crecimiento y m\'{a}s
+r\'{a}pido decrecimiento.
+\end{enumerate}
+
+\item El capit\'{a}n Ralph se encontr\'{o} en el lado soleado de Mercurio y
+not\'{o} que su traje espacial se fund\'{\i}a. La temperatura en su sistema
+rectangular de coordenada en su vecindad viene dada por
+\[
+T(x,y,z)=e^{-x}+e^{-zy}+e^{-3z}
+\]
+Si \'{e}l est\'{a} ubicado en $(1,1,1)$. \textquestiondown En qu\'{e}
+direcci\'{o}n deber\'{a} comenzar a moverse con el fin de enfriarse lo m\'{a}s
+r\'{a}pido posible?
+
+
+
+
+
+\item Sea $F:\mathbb{R}^{2}\rightarrow\mathbb{R}^{2}$ dada por $F(x,y)=(e^{x}%
+\cos y,e^{x}\sin y).$ Pruebe que $\left\vert DF(x,y)\right\vert \neq0$
+$\,\forall(x,y)\in\mathbb{R}^{2}$ pero que $F$ no es inyectiva.
+
+\item Determine si las siguientes aplicaciones son localmente
+inversibles de clase $C^{1}$ en  $P$  y calcular el diferencial de
+$F^{-1}$ en el punto $F(P)$,
+
+\begin{enumerate}
+\item $F(x,y)=(x^{2}-y^{2},2xy)$ \ en $P=(x,y)\neq(0,0)$
+
+\item $F(x,y)=(\sin x,\cos(xy))$ \ en $P=(\pi,\pi/2)$
+\end{enumerate}
+
+\item Sea $F:\mathbb{R}^2\rightarrow \mathbb{R}^2$ dada por
+$F(x,y)=(x^3 y+3x^2 y^2-7 x-4y, xy+y)$
+
+\begin{enumerate}
+
+\item Demostrar que existe un entorno $U\subseteq \mathbb{R}^2$
+tal que $(1,1)\in U$, un entorno $V\subseteq \mathbb{R}^2$ tal que
+$(-7,2)\in V$ y una inversa para $F$, $F^{-1}:V\rightarrow U,$
+$C^1$ tal que $F^{-1}(-7,2)=(1,1).$
+
+\item Sean $g:\mathbb{R}^2\rightarrow \mathbb{R}$ una funci\'on
+$C^1$ tal que $\frac{\partial g}{\partial x}(1,1)=2$,
+$\frac{\partial g}{\partial y}(1,1)=5$ y
+$v=\left(\frac{3}{5},\frac{4}{5}\right)$. Calcular $\frac{\partial
+(g o F^{-1}) }{\partial v}(-7,2)$.
+
+\end{enumerate}
+
+
+\item Sea $f(x,y,z)=x^{3}-2y^{2}+z^{2}$. Demuestre que $f(x,y,z)=0$ define una
+funci\'{o}n impl\'{\i}cita $x=\varphi(y,z)$ en el punto $(1,1,1)$. Encuentre
+$\frac{\partial\varphi}{\partial y}(1,1)$ y $\frac{\partial\varphi}{\partial
+z}(1,1)$.
+
+
+
+\item Encuentre la soluci\'{o}n $y=f(x,z)$ de $x^{2}+y^{2}-z^{3}=0$ en un
+entorno de los siguientes puntos del plano $xz$ y escribir expl\'{\i}citamente
+esos entornos
+
+\begin{enumerate}
+\item $\left(  5,10\right)  $
+
+\item $\left(  0,64\right)  $
+\end{enumerate}
+
+\item Determine las derivadas parciales de las funciones que quedan definidas
+impl\'{\i}citamente en un entorno del punto dado mediante las relaciones
+
+\begin{enumerate}
+\item $f(x,y)=\frac{1}{4}x^{2}-y^{2}=1$ \quad$P=(2,0)$
+
+\item $g(x,y)=x^{5}+y^{y}+xy=3$ \quad$P=(1,1)$
+
+\item $h(x,y,z)=x^{3}+2y^{3}+z^{3}-3xyz-2y-8=0$ \quad$P=(0,0,2)$
+\end{enumerate}
+
+
+\item  El paraboloide  $3x^2+2y^2-2z=1$ y la superficie esf\'erica
+$x^2+y^2+z^2-4y-2z+2=0$ se cortan  en el punto $(1,1,2)$:
+\begin{enumerate}
+\item Hallar el plano tangente en dicho punto, probar que ambos
+planos se cortan ortgonalmente y encontrar la recta de
+intersecci\'on de los dos planos tangentes.
+
+\item Usando el teorema de la funci\'on impl{\'\i}cita, probar que
+en dicho punto, las dos superficies se cortan ortogonalmente y que
+ la recta tangente a la curva de intersecci\'on de las dos
+superficies en dicho punto es la intersecci\'on de los dos planos
+tangentes.
+\end{enumerate}
+
+\item Probar que existe una curva que es intersecci\'on de las
+superficies $z=4x^2-3 y^2, $ $x^2+y^2+z^2=24$ en el punto
+$P=(2,-2,4)$. Hallar la recta tangente de dicha curva en el punto
+$P$.
+
+
+
+
+
+
+
+
+\end{enumerate}
+
+\foto{Dirichlet}{Johann Peter Gustav Lejeune Dirichlet\\1805--1859,
+Francia-Alemania}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1

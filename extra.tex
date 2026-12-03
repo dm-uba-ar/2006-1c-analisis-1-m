@@ -1,0 +1,880 @@
+\documentclass[a4paper,oneside,fleqn,draft]{article}
+\usepackage{practicas}
+\usepackage[latin1]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{mdwlist}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Practica{$\omega$}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\abs[1]{\left\lvert#1\right\rvert}
+\renewcommand\epsilon\varepsilon
+\let\eps\epsilon
+
+\def\xitem#1{%
+  \let\origmakelabel\makelabel
+  \def\makelabel##1{\hss\llap{#1##1}}%
+  \item\let\makelabel\origmakelabel
+}
+
+\makeatletter
+\def\ejercicios{%
+  \ifnum \@enumdepth >\thr@@\@toodeep\else
+    \advance\@enumdepth\@ne
+    \edef\@enumctr{enum\romannumeral\the\@enumdepth}%
+      \expandafter
+      \list
+        \csname label\@enumctr\endcsname
+        {\usecounter\@enumctr
+         \def\makelabel##1{{\textbf{\thesection.##1}}}%
+         \leftmargin0pt%
+         \itemindent0pt%
+         \labelwidth-\labelsep
+         \parsep0pt%
+         \itemsep1em%
+         \listparindent\parindent
+         }%
+ \fi}
+\let\endejercicios\endlist
+\makeatother
+
+\begin{document}
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Desigualdades \&c}
+
+\begin{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $A\subset\RR$ acotado superiormente y sea $x\in A$.
+\begin{enumerate}
+\item Si $x<\sup A$, entonces $\sup A\setminus\{x\}=\sup A$.
+\item Si $\sup A\setminus\{x\} < \sup A$, entonces $x=\sup A$,
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $A$, $B\subset\RR$. Mostrar que
+$\sup(A+B)=\sup A+\sup B$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $A$, $B\subset\RR$ subconjuntos acotados. Determinar la validez de las
+siguiente afirmaciones, dando demostraciones o contraejemplos, según
+corresponda.
+\begin{enumerate}
+\item Si $A\subset B$, entonces $\sup A\leq \sup B$.
+\item $\sup A\cup B=\max\{\sup A,\sup B\}$.
+\item $\sup(A+B) < \sup A+\sup B$.
+\item $\sup -A = -\inf A$.
+\item $\sup A+\inf B \leq \sup A+B$.
+\end{enumerate}
+
+
+\end{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Límites, sucesiones, series.}
+
+\begin{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de términos reales que es creciente. Si
+posee una subsucesión convergente, entonces ella misma converge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que una sucesión $(a_n)_{n\geq1}$ de términs reales converge sii
+convergen las subsucesiones $(a_{2n})_{n\geq1}$, $(a_{2n+1})$ y $(a_{3n})$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular:
+\begin{multicols}{2}
+\begin{enumerate}
+\item $\lim\limits_{x\to+\infty}\frac{\sin x-x}{x^3}$;
+\item $\lim\limits_{n\to+\infty}\left(n\sin\frac1n\right)^{n^2}$.
+\end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item\textit{Aproximaciones de $\sqrt \alpha$.} Sea $\alpha>0$. Consideramos la
+sucesión $(a_n)_{n\geq1}$ tal que $a_1\in\RR^+$ es un número positivo dado, y 
+  \[
+  a_{n+1} = \frac12\left(a_n+\frac\alpha{a_n}\right)
+  \]
+si $n\geq1$.
+\begin{enumerate}
+\item Mostrar que
+  \[
+  a_{n+1}^2 - \alpha = \frac{(u_n^2-\alpha)^2}{4a_n^2},
+  \]
+que $a_n\geq\sqrt\alpha$ y que la sucesión decrece.
+\item Usando que $a_{n+1}^2-\alpha =
+(a_{n+1}-\sqrt\alpha)(a_{n+1}+\sqrt\alpha)$, acotar $a_{n+1}-\sqrt\alpha$ en
+términos de $a_n-\sqrt\alpha$.
+\item Si $a_1-\sqrt\alpha\leq k$, mostrar que
+  \[
+  a_n-\sqrt\alpha \leq 2\sqrt\alpha\left(\frac k{2\sqrt\alpha}\right)^{2^{n-1}}.
+  \]
+\item Calcular \emph{a mano} $\sqrt{10}$ con error menor que $10^{-8}$ usando
+este método, con $a_1=3$.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $x\in\RR$ y, si $n\in\NN$, 
+  \[
+  a_n = \frac{[x] + [2x] + [3x] + \dots + [nx]}{n^2}.
+  \]
+Calcular $\lim\limits_{n\to+\infty}a_n$. Deducir de esto que $\QQ$ es denso en
+$\RR$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $a_0$, $b_0\in\RR$, y definamos sucesiones $(a_n)_{n\geq1}$ y
+$(b_n)_{n\geq1}$ poniendo, para cada $n\geq0$, 
+  \[
+  a_{n+1} = \frac{2a_n+b_n}3
+  \qquad\text{y}\qquad
+  a_{n+1} = \frac{a_n+2b_n}3.
+  \]
+Mostrar que ambas sucesiones convergen al mismo límite y calcularlo.
+  
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$ y $(b_n)_{n\geq1}$ dos sucesiones de términos reales
+tales que
+  \[
+  \lim_{n\to+\infty}(a_n+b_n)=\lim_{n\to+\infty}a_nb_n=0.
+  \]
+Mostrar que $\lim\limits_{n\to+\infty}a_n= \lim\limits_{n\to+\infty}b_n=0$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$ y $(b_n)_{n\geq1}$ dos sucesiones de términos reales
+tales que $a_n$, $b_n\in[0,1]$ para todo $n\in\NN$ y 
+  \(
+  \lim\limits_{n\to+\infty}a_nb_n=1
+  \).
+Mostrar que entonces es
+$\lim\limits_{n\to+\infty}a_n \lim\limits_{n\to+\infty}b_n=1$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$ y $(b_n)_{n\geq1}$ dos sucesiones convergentes de
+términos reales, con límites $\alpha$ y $\beta$. Sea, para cada $n\geq1$, 
+  \[
+  c_n = \frac1n\sum_{i=1}^na_ib_{n-1}.
+  \]
+Determinar si $(c_n)_{n\geq1}$ converge, y, en ese caso, su límite.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que si $x>0$, entonces
+  \[
+  x-\frac{x^2}2 < \ln(1+x) < x.
+  \]
+Usando esto, calcular
+  $\displaystyle
+  \lim_{n\to+\infty}
+        \left(1+\frac1{n^2}\right)
+        \left(1+\frac2{n^2}\right)
+        \dots
+        \left(1+\frac n{n^2}\right)
+  $.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$ y $(b_n)_{n\geq1}$ dos sucesiones de términos
+positivos y supongamos que $\sum_{n\geq0}b_n=+\infty$. Si existe $n_0$ tal que
+  \[
+  \frac{a_{n+1}}{a_{n}} \geq \frac{b_{n+1}}{a_{b+1}}
+  \]
+si $n\geq n_0$, entonces $\sum_{n\geq1}a_n=+\infty$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(x_n)_{n\in\NN}$ una sucesión convergente de números reales y sean
+$a$,~$b\in\RR$ tales que $a\leq x_n\leq b$ cualquiera sea $n\in\NN$. Mostrar que
+entonces se tiene que $\lim_{n\to+\infty}x_n\in[a,b]$. 
+
+¿Qué puede decir si es $a<x_n<b$ para cada $n\in\NN$?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $a$, $b>0$. Definimos dos sucesiones $(a_n)_{n\geq1}$ y
+$(b_n)_{n\geq1}$ poniendo $a_1=a$, $b_1=b$, y, para cada $n\geq1$, 
+  \begin{gather*}
+  a_{n+1} = \frac{a_n+b_n}2, \\
+  b_{n+1} = \sqrt{a_nb_n}.
+  \end{gather*}
+Muestre que ambas sucesiones convergen, y que 
+  $\displaystyle
+  \lim_{n\to+\infty}a_n = \lim_{n\to+\infty}b_n
+  $.
+  
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de \emph{variación acotada}, esto es,
+tal que si 
+  \[
+  v_n=\sum_{i=1}^n\abs{a_{i+1}-a_i},
+  \]
+la sucesión $(v_n)_{n\geq1}$ es acotada. Existen entonces 
+$\lim\limits_{n\to+\infty}v_n$ y $\lim\limits_{n\to+\infty}a_n$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Una sucesión $(x_n)_{n\geq1}$ no posee subsucesiones convergentes si y
+solamente si $\lim\limits_{n\to+\infty}\abs{x_n}=+\infty$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión convergente de términos positivos y
+pongamos $a=\lim\limits_{n\to+\infty}a_n$. Entonces 
+  \[
+  \lim_{n\to+\infty}\sqrt[n]{a_1\dots a_n} = a.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$ y $(b_n)_{n\geq1}$ dos sucesiones reales. Supongamos
+que $b_n>0$ cualquiera sea $n\geq1$ y que $\sum_{n\geq1}b_n=+\infty$. Entonces,
+si 
+  $\displaystyle
+  \lim_{n\to+\infty}\frac{a_n}{b_n} = a
+  $,
+también es
+  $\displaystyle
+  \lim_{n\to+\infty} 
+    \frac{x_1+\dots+x_n}{y_1+\dots + y_n}
+    = a
+  $.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $p\in\NN$. Muestre que
+  $\displaystyle
+  \lim_{n\to+\infty}\frac{1^p+\dots+n^p}{n^{p+1}}
+  =
+  \frac{1}{n^{p+1}}
+  $.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que existe el límite de la sucesión
+  \[
+  \sqrt2,\;
+  {\sqrt2}^{\sqrt2},\;
+  {\sqrt2}^{{\sqrt2}^{\sqrt2}}, \;
+  {\sqrt2}^{{\sqrt2}^{{\sqrt2}^{\sqrt2}}},\;
+  \dots
+  \]
+¿Qué otros números pueden tomar el papel de $\sqrt2$ en este ejercicio
+manteniendo la conclusión?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que existe el límite de la sucesión
+  \[
+  \sqrt2, \;
+  \sqrt{2\sqrt2}, \;
+  \sqrt{2\sqrt{2\sqrt2}}, \;
+  \sqrt{2\sqrt{2\sqrt{2\sqrt2}}}, \;
+  \dots
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que existe el límite de la sucesión
+  \[
+  1,\;
+  \cfrac1{1+1},\;
+  \cfrac1{1+\cfrac1{1+1}},\;
+  \cfrac1{1+\cfrac1{1+\cfrac1{1+1}}},\;
+  \cfrac1{1+\cfrac1{1+\cfrac1{1+\cfrac1{1+1}}}},\;
+  \dots
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión convergente de términos reales. Si
+ponemos $a=\lim\limits_{n\to+\infty}a_n$, es
+  \[
+  \lim_{n\to+\infty}\frac{a_1+\dots+a_n}n = a.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item\textit{Condensación de Cauchy.} 
+Sea $(a_n)_{n\geq1}$ una sucesión decreciente de términos positivos.
+Entonces, si $\sum_{n\geq1}a_n$ converge, la serie $\sum_{n\geq1}2^na_{2^n}$
+también converge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $x\in\RR$. Muestre que las series
+  $\displaystyle
+  \sum_{n\geq1}\frac{\sin nx}n
+  $ 
+y
+  $\displaystyle
+  \sum_{n\geq1}\frac{\cos nx}n
+  $
+convergen.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Determine si las series siguientes convergen, y, en ese caso, si lo hacen
+absolutamente.
+\begin{multicols}{2}
+\begin{enumerate}
+\item $\displaystyle\sum_{n\geq1}\frac{(-1)^{n+1}}{n^{1+1/n}}$;
+\item $\displaystyle\sum_{n\geq1}\frac{\sin n}{2^n-n}$;
+\item $\displaystyle\sum_{n\geq1}\frac{(-1)^{n+1}}{\log n}$;
+\item $\displaystyle\sum_{n\geq1}(-1)^{n+1}\frac{\abs{\sin n}}n$;
+\item $\displaystyle\sum_{n\geq1}(-1)^{n+1}\frac{n^2-4n}{2n^3+n-5}$.
+\end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $\sum_{n\geq1}a_n$ una serie de términos positivos que convege.
+Mostrar que las series
+  $\displaystyle
+  \sum_{n\geq1}\frac{a_n}{1+a_n}
+  $
+y 
+  $\displaystyle
+  \sum_{n\geq1}\frac{a_n}{1+n^2a_n}
+  $
+son también convergentes y que las series
+  $\displaystyle
+  \sum_{n\geq1}\frac{a_n}{1+na_n}
+  $
+y
+  $\displaystyle
+  \sum_{n\geq1}\frac{a_n}{1+a_n^2}
+  $
+a veces convergen y a veces no.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Estudiar la convergencia de las siguiente series.
+\begin{multicols}{2}
+\begin{enumerate}
+\item $\displaystyle\sum_{n\geq0}\frac{a^n}{1+a^{2n}}$;
+\item $\displaystyle\sum_{n\geq1}\frac{(-1)^n}{\sqrt{n^2+n}}$;
+\item $\displaystyle\sum_{n\geq1}\frac{1+(-1)^n\sqrt{n}}{n}$;
+\item $\displaystyle\sum_{n\geq1}\frac{2\cdot4\cdot6\cdots (2n)}{n^n}$;
+\item $\displaystyle\sum_{n\geq1}\frac{1!+2!+\dots+n!}{(n+2)!}$;
+\item $\displaystyle\sum_{n\geq1}\frac{1!-2!+\dots\pm n!}{(n+1)!}$;
+\item $\displaystyle\sum_{n\geq1}\left(\sqrt{1+\frac{(-1)^n}{\sqrt n}}-1\right)$;
+\end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Si $\alpha>0$, determinar el carácter de la serie
+  $\displaystyle
+  \sum_{n\geq1}\frac{(-1)^n}{\sqrt{n^\alpha+(-1)^n}}
+  $.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Supongamos que $(a_n)_{n\geq1}$ es una sucesión de números reales
+positivos tal que
+  $
+  \lim\limits_{n\to+\infty}{a_{2n+1}}{a_{2n}} = a
+  $
+y
+  $
+  \lim\limits_{n\to+\infty}{a_{2n}}{a_{2n-1}} = b
+  $.
+¿Qué puede decir sobre el carácter de la serie $\sum_{n\geq1}a_n$?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$, $(b_n)_{n\geq1}$ y $(c_n)_{n\geq1}$ sucesiones de
+números reales tales que las series $\sum_{n\geq1}a_n$ y $\sum_{n\geq1}c_n$
+convergen y
+  $
+  a_n\leq b_n\leq c_n
+  $
+cualquiera sea $n\geq1$. Mostrar que entonces la serie $\sum_{n\geq1}b_n$
+converge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de términos reales positivos. Mostrar
+que la serie
+  $\displaystyle
+  \sum_{n\geq1} \frac{a_n}{(1+a_1)(1+a_2)\dots(1+a_n)}
+  $
+converge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Determine la suma de las siguientes series:
+\begin{multicols}{2}
+\begin{enumerate}
+\item $\displaystyle\sum_{n\geq2}\frac1{n^2-1}$;
+\item $\displaystyle\sum_{n\geq0}\frac1{n^3+2n^2+7n+1}$;
+\item $\displaystyle\sum_{n\geq1}\ln\left(1+\frac2{k(k+3)}\right)$;
+\end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de números reales tal que
+$\sum_{n\geq1}na_n$ converge. Entonces $\sum_{n\geq1}a_n$ también converge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de términos reales positivos. Pongamos,
+para cada $n\geq1$,
+  \[
+  b_n=\frac{a_n+a_{n+1}+\dots+a_{2n-1}}n.
+  \]
+Mostrar que la serie $\sum_{n\geq1}b_n$ converge sii $\sum_{n\geq1}a_n$ lo hace.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de términos reales positivos. Pongamos,
+para cada $n\geq1$, 
+  \[
+  b_n=\frac1{n(n+1)} \sum_{m=1}^n ma_m.
+  \]
+Mostrar que la serie $\sum_{n\geq1}a_n$ converge sii lo hace $\sum_{n\geq1}b_n$,
+y que en ese caso ambas tienen la misma suma.
+
+%%%%%%%%%%%%%%%%%%%%
+\item\textit{Criterio de Raabe.} Sea $(a_n)_{n\geq1}$ una sucesión de términos
+positivos. 
+
+Supongamos que existen $k\in\RR$ y $n_0\geq1$ tales que si $n\geq
+n_0$, 
+  \[
+  \frac{u_n}{u_{n+1}} \geq 1+\frac kn.
+  \]
+Entonces $\sum_{n\geq1}a_n$ converge.
+
+Por otro lado, si existe $n_0\geq1$ tal que
+  \[
+  \frac{u_n}{u_{n+1}} \leq 1+\frac1n
+  \]
+si $n\geq n_0$, entonces $\sum_{n\geq1}a_n$ diverge.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que es finito el conjunto de los números naturales $n\in\NN$ tales
+que $2^{n^2}\leq (4n)!$. 
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $(a_n)_{n\geq1}$ y $(b_n)_{n\geq1}$ sucesión reales tales que
+$(b_n)$ es estrictamente creciente y no acotada. Supongamos que
+  \[
+  \lim_{n\to+\infty}\frac{a_n-a_{n-1}}{b_n-b_{n-1}} = \lambda.
+  \]
+Mostrar que $\lim_{n\to+\infty}\frac{a_n}{b_n}=\lambda$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión real acotada tal que
+$\lim_{n\to+\infty}\left(x_n+x_{2n}/2\right)=1$. Mostrar que entonces
+$\lim_{n\to+\infty}x_n=\frac23$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $\xi\in\RR$ y sea $(r_n)_{n\geq1}$ una sucesión de números
+\emph{racionales} que converge a $\xi$. Supongamos que $r_n=\frac{p_n}{q_n}$ con
+$p_n\in\ZZ$ y $q_n\in\NN$.
+
+Mostrar que si una de las sucesiones $(p_n)_{n\geq1}$ o $(q_n)_{n\geq1}$ es
+acotada, entonces la otra también, y en ese caso $\xi\in\QQ$. 
+Deducir de esto que si $x\in\RR\setminus\QQ$, entonces 
+  \[
+  \lim_{n\to+\infty}\abs{p_n}
+    = \lim_{n\to+\infty}\abs{q_n}
+    = +\infty.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que una sucesión real acotada $(a_n)_{n\geq1}$ que no
+converge posee al menos dos subsucesiones convergentes con límites distintos.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Mostrar que para cada $n\in\NN$ la ecuación
+  \[
+  x+\dots+x^n=1
+  \]
+posee exactamente una raíz $a_n$ positiva y que la sucesión
+$(a_n)_{n\geq1}$ es decreciente. Mostrar además que
+$\lim_{n\to+\infty}a_n=\frac12$; para ello considerar la expresión
+$a_n^{n+1}-1$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión real acotada. Definimos dos sucesiones
+$(x_n)_{n\geq1}$ y $(y_n)_{n\geq1}$ poniendo $x_n = \sup\{a_k:k\geq n\}$ y $y_n
+= \inf\{a_k:k\geq n\}$ para cada $n\in\NN$. Mostrar
+\begin{enumerate}
+\item que las sucesiones $(x_n)_{n\geq1}$ y $(y_n)_{n\geq1}$ convergen; y 
+\item que poseen el mismo límite sii la sucesión $(a_n)_{n\geq1}$ converge.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión de términos reales positivos que
+converge a $0$. Entonces:
+\begin{enumerate}
+\item existen infinitos valores de $n\in\NN$ tales que $a_n=\max\{a_k:k\geq n\}$;
+\item existen infinitos valores de $n\in\NN$ tales que $a_n=\min\{a_k:k\leq
+n\}$;
+\xitem* finalmente, existe una biyección $\sigma:\NN\to\NN$ tal que la sucesión
+$(a_{\sigma(n)})_{n\geq1}$ decrece a $0$.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\NN\to\NN$ una función inyectiva. Entonces 
+  \[
+  \lim_{n\to+\infty}
+        \left(
+          \frac{f(1)}{1^2}
+          + \frac{f(2)}{2^2}
+          + \dots
+          + \frac{f(n)}{n^2}
+        \right) = +\infty.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $(a_n)_{n\geq1}$ una sucesión acotada de términos reales que es tal
+que $\lim_{n\to+\infty}(a_{n+1}-a_n)=0$. Mostrar que el conjunto de límites de
+todas las subsucesiones convergentes de $(a_n)_{n\geq1}$ es un intervalo.
+
+\end{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Continuidad}
+
+\begin{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función continua. Entonces el conjunto $f^{-1}(0)$
+es cerrado, $f^{-1}(\RR^+)$ es abierto y $f^{-1}([a,b])$ es cerrado. ¿Qué puede
+decir de $f^{-1}\bigl([a,b)\bigr)?$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ continua tal que si $A\subset\RR$ es abierto, entonces
+$f(A)$ es abierto. Entonces $f$ es inyectiva y, en particular, monótona.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función continua y sea $a\in\RR$. Definimos una
+sucesión $(a_n)_{n\geq0}$ poniendo $a_0=a$ y $a_{n+1}=f(a_n)$ si $n\geq0$.
+Supongamos que existe $\alpha=\lim_{n\to+\infty}a_n$. Entonces
+$f(\alpha)=\alpha$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:[a,b]\to\RR$ una función \emph{conveza}, esto es, tal que
+  \[
+  f\bigl(tx+(1-yt)y\bigr) \leq t\,f(x)+(1-t)\,f(y)
+  \]
+cualesquiera sean $x$, $y\in[a,b]$ y $t\in[0,1]$. Muestre que $f$ es continua.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función acotada y continua. Mostrar que existe
+$\xi\in\RR$ tal que $f(x)=x$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $f$, $g:[0,1]\to\RR$ dos funciones continuas. Supongamos que
+$f(x)<g(x)$ para todo $x\in[0,1]$. Entonces existe $k>0$ tal que $f(x)+k<g(x)$
+si $x\in[0,1]$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:[a,b]\to\RR$ creciente tal que $f\bigl([a,b]\bigr)=[f(a),f(b)]$.
+Mostrar que $f$ es continua.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Si $f:\RR\to\RR$ es continua y tal que
+  \[
+  f(x)=f(x^2)
+  \]
+para todo $x\in\RR$, entonces $f$ es constante.
+
+%%%%%%%%%%%%%%%%%%%%
+\item ¿Existe una función continua biyectiva $f:[0,1)\to\RR$?
+
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $f$, $g:[a,b]\to\RR$ dos funciones. Definimos nuevas
+funciones $M$, $m:[a,b]\to\RR$ poniendo
+  \begin{gather*}
+  M(x) = \max\{f(x),g(x)\} \\
+\shortintertext{y}
+  m(x) = \min\{f(x),g(x)\} 
+  \end{gather*}
+cualquiera sea $x\in[a,b]$. Muestre que si $f$ y $g$ son continuas, $M$ y $m$
+también lo son.
+  
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $f$, $g:[a,b]\to\RR$ funciones continuas, diferenciables en $(a,b)$.
+Si $f(a)\leq g(a)$ y $f'(x)<g'(x)$ cualquiera sea $x\in(a,b)$, entonces es
+$f(x)<g(x)$ cualquiera sea $x\in(a,b]$.
+
+\end{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Derivadas}
+
+\begin{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR^+_0\to\RR$ una función derivable tal que
+$\lim_{x\to+\infty}f(x)=L$. Entonces si $c>0$, es
+  \[
+  \lim_{x\to+\infty} f(x+c)-f(x) = cL
+  \]
+y  
+  \[
+  \lim_{x\to+\infty} \frac{f(x)}{x}=L.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR^+_0\to\RR$ una función dos veces derivable. Si $f''$ es acotada
+y existe $\lim_{x\to+\infty} f(x)$, entonces
+  \[
+  \lim_{x\to+\infty} f'(x) = 0.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f(a,b)\to\RR$ una función tal que cualquiera sea $x\in(a,b)$, existe
+la derivada a derecha $f'(x+)$ y es $f'(x+)>0$. Entonces $f$ es creciente.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:[a,b]\to\RR$ continua. Si $f$ es derivable en $(a,b)$ y
+$f(a)=f(b)=0$, entonces, cualquiera sea $k\in\RR$, existe $c\in(a,b)$ tal que
+$f'(c)=kf(c)$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $f$, $g:\RR\to\RR$ funciones infinitamente diferenciables. Calcule
+$(fg)''$ y $(fg)'''$ en términos de las derivadas de $f$ y de $g$.
+\emph{Adivine} una fórmula para $(fg)^{(4)}$. ¿Puede seguir?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ dada por
+  \[
+  f(x)=\begin{cases}
+                0, & \text{si $x\leq 0$;} \\
+                e^{-1/x}, & \text{si $x>0$.}
+       \end{cases}
+  \]
+\begin{enumerate}
+\item Mostrar que $f$ es diferenciable.
+\xitem* Mostrar, más aún, que $f$ es infinitamente diferenciable.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $a>1$ y $x>0$. Mostrar que 
+  \[
+  x^a-1\geq a(x-1).
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $p$, $q\geq1$ tales que $\frac1p+\frac1q=1$. Entonces, si $x\geq1$, 
+  \[
+  x^{1/p}\leq \frac xp+\frac1q.
+  \]
+  
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función dos veces derivable. Mostrar que si
+$x\in\RR$, entonces existe $y\in\RR$ tal que 
+  \[
+  \abs{f(x+1)-2f(x)+f(x-1)} < 1\abs{f''(y)}.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función convexa derivable. Mostrar que $f'$ es
+continua.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ deribavle y $a\in\RR$ tales que $f'(a)\neq0$. Entonces:
+\begin{enumerate}
+\item Existe $\eps>0$ tal que si $x\in(a-\eps,a+\eps)$, $f(x)\neq f(a)$.
+\item Si $f'$ es continua en $a$, entonces existe un intervalo abierto $I$ tal
+que $a\in I$ y $f|_I$ es inyectiva.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función derivable. Mostrar que $\abs{f}$~es
+derivable a izquierda y a derecha en todo~$\RR$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función derivable y acotada tal que existe finito
+$\lim_{x\to+\infty}f'(x)=l$. Mostrar que $l=0$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:[a,b]\to\RR$ una función derivable, esto es, la restricción a
+$[a,b]$ de una función derivable definida en un abierto que contenga a este
+intervalo.
+\begin{enumerate}
+\item Si $f'(x)\neq0$ si $x\in[a,b]$, entonces $f'$ tiene signo constante en
+$[a,b]$.
+\item El conjunto $f'\bigl([a,b]\bigr)$ es un intervalo.
+\end{enumerate}
+Notemos que esta última parte implica que el teorema de los valores intermedio
+vale para la derivada de una función, aunque esta derivada no sea continua.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:[a,b]\to\RR$ una función derivable tal que $f(a)=f(b)=0$ y
+$f'(a)f'(b)>0$. Entonces existe $c\in(a,b)$ tal que $f(c)=0$. ¿Qué puede decir
+sobre el signo de $f'(c)$?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:(a,+\infty)\to\RR$ una función derivable tal que
+$\lim_{x\to+\infty}f(x)=f(a)$. Mostrar que existe $\xi\in(a,+\infty)$ tal que
+$f'(\xi)=0$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función derivable tal que $f(0)=0$. Calcular
+  \[
+  \lim_{n\to+\infty}\sum_{k=1}^n f\left(\frac k{n^2}\right).
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función derivable tal que si $x\in\RR$, es
+$f(x)f'(x)\geq0$. Mostrar que $f^{-1}(\RR\setminus\{0\})$ es un intervalo.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Determinar todas las funciones derivables $f:\RR\to\RR$ tales que
+  \[
+  f(2x)=2f(x), \qquad\forall x\in\RR.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Muestre que:
+\begin{enumerate}
+\item $\displaystyle \lim_{x\to0}
+           \left(\frac1{\sin^2x}-\frac1{\sinh^2x}\right) 
+         = \frac23$;
+\item $\displaystyle \lim_{x\to0}
+           \frac{\sin x\sinh x-\tan x\tanh x}{\sinh^4x-\tanh^4x} 
+         = -\frac1{12}$;
+\item $\displaystyle \lim_{x\to+\infty}
+           \cosh^\alpha x-\sinh^\alpha x 
+         = \begin{cases}
+              +\infty, & \text{si $\alpha>0$; } \\
+              1, & \text{si $\alpha=2$; } \\
+              0, & \text{si $\alpha<2$; }
+            \end{cases}$
+\item $\displaystyle \lim_{x\to0}
+           \frac{\exp x^2-\cosh\sqrt2x}{(\cosh x-\cos x)(\cosh2x-\cos 2x)}
+         = \frac1{12}$;
+\item $\displaystyle \lim_{x\to1/2} 
+           (2x^2-3x+1)\tan \pi x
+         = \frac1\pi$;
+\item $\displaystyle \lim_{x\to3/2} 
+          \frac{\cos\pi x}{4x^2-9} 
+        = \frac\pi{12}$;
+\item $\displaystyle \lim_{x\to\pi/3} 
+          \frac{\sin3x}{1-2\cos x} 
+        = -\sqrt3$;
+\item $\displaystyle \lim_{x\to0} 
+          \frac{e^{\sin x}-e^x}{\sin x-x} 
+        = 1$;
+\item $\displaystyle \lim_{x\to0} 
+          \frac1x\ln\left(\frac{e^x-1}x\right) 
+        = \frac12$;
+\item $\displaystyle \lim_{x\to1+} 
+          \frac{x^x-1}{\ln x-x+1} 
+        = +\infty$;
+\item $\displaystyle \lim_{x\to a}
+         \frac{x^a-a^x}{\log_ax-\log_xa}
+        = \frac{a^{a+1}\ln a(1-\ln a)}2$;
+\item $\displaystyle \lim_{x\to0}
+         \left(\frac{a^x+b^x}{1+c^x}\right)^{1/x}
+        = \exp\left(\frac{a+b-c}2\right)$;
+\item $\displaystyle \lim_{x\to0+}
+          \frac{x^{x^x}}{x^x-1}
+         = 0$;
+\item $\displaystyle \lim_{x\to0+}
+         x^{\arcsin x}
+        = 1$;
+\item $\displaystyle \lim_{x\to0+}
+         \frac{(\sin x)^{\sin x} - 1}{x^x-1}
+        = 1$;
+\item $\displaystyle \lim_{x\to1}
+         (2-x)^{\tan(\pi x/2)}
+        = e^{2/\pi}$;
+\item $\displaystyle \lim_{x\to0}
+         (\sin x+\cos x)^{1/x}
+        = e$;
+\item $\displaystyle \lim_{x\to0}
+         (\cos2x-2\sin x)^{1/x}
+        = e^{-2}$;
+\item $\displaystyle \lim_{x\to\pi/2}
+         (\sin x)^{\tan x}
+        = 1$;
+\item $\displaystyle \lim_{x\to0}
+         \frac{\sqrt{3x+1}-\sqrt{x+1}}{\sin x}
+        = 1$.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ dos veces derivable. Determinar
+  \[
+  \lim_{h\to0}
+    \frac{f(x-h) - 2f(x) + f(x+h)}{h^2}
+  \]
+para cada $x\in\RR$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ $n+1$ veces derivable y sea $a\in\RR$. 
+Usando la forma de Lagrange para el resto del desarrollo de Taylor de grado
+$n-1$ de $f$ en $a$ nos dice que para cada $h\in\RR$ existe $\theta_h\in(0,1)$ tal que
+  \[
+  f(a+h) = f(a) 
+         + h f'(a) 
+         + \dots
+         + \frac{h^{n-1}}{(n-1)!} f^{(n-1)}(a)
+         + \frac{h^n}{n!} f^{(n)}(a+\theta_h h).
+  \]
+Mostrar que si $f^{(n+1)}(a)\neq0$, entonces para $h$ suficientemente pequeño,
+hay un~\emph{único} tal $\theta_h$. Más aún, en ese caso es
+$\lim_{h\to0}\theta_h = \frac1{n+1}$.
+  
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función dos veces derivable con continuidad tal que
+existen $\alpha$, $\beta\in\RR$ tales que $\abs{f(x)}\leq\alpha$ y
+$\abs{f''(x)}\leq\beta$ cualquiera sea $x\in\RR$. Mostrar que entonces vale que
+  \[
+  \forall h\in\RR, \forall x\in\RR,\;\abs{f'(x)}\leq \frac{2\alpha}h +
+  \frac{h\beta}2.
+  \]
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función dos veces derivable con continuidad tal que
+$f$ y $f''$ son acotadas. Mostrar que $f'$ es acotada.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:(a,b)\to\RR$ una función derivable. Entonces $f$ es estrictamente
+creciente  sii el conjunto $\{x\in(a,b):f'(x)>0\}$ es denso en $(a,b)$.
+
+\end{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Sin clasificar}
+
+\begin{ejercicios}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ creciente y tal que $f(f(x))=x$ cualquiera sea
+$x\in\RR$. Mostrar que $f$ es la función identidad.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:(0,+\infty)\to\RR$ una función creciente. Sea $g:(0,+\infty)\to\RR$
+la función tal que $g(x)=f(x)/x$ si $x>0$. Mostrar que si $g$ es decreciente,
+entonces $f$ es continua.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Consideremos una función $f:\RR\to\RR$ y supongamos que cualquiera sea
+$x\in\RR$ existe $\eps>0$ tal que la restricción de $f$ a $(x-\eps,x+\eps)$ es
+creciente. Entonces $f$ es creciente.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$. Decimos que $f$ es \emph{localmente monótona a derecha}
+si
+  \begin{quotation}
+  cualquiera sea $x\in\RR$, existe $\delta>0$ tal que si $y\in[x,x+\delta]$,
+  entonces $f(y)\geq f(x)$.
+  \end{quotation}
+Mostrar que una función localmente monótona a derecha es monótona.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ tal que 
+  \[
+  |x-y|<|x-z| \Rightarrow \abs{f(x)-f(y)} < \abs{f(x)-y)}.
+  \]
+Mostrar que $f$ es una función continua inyectiva.
+
+\end{ejercicios}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1

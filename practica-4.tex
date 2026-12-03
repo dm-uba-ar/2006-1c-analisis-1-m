@@ -1,0 +1,133 @@
+\documentclass[a4paper,oneside,fleqn]{article}
+\usepackage{practicas}
+\usepackage[latin1]{inputenc}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Practica{4}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\abs[1]{\left\lvert#1\right\rvert}
+\renewcommand\epsilon\varepsilon
+\newcommand\dlim{\lim\limits}
+
+\begin{document}
+\maketitle 
+
+\begin{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Hallar los valores de $x\in\RR$ para los cuales convergen las
+siguientes series:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\sum_{n=1}^{\infty}\frac{x^{n}}{2^{n}}$
+  \item $\sum_{n=1}^{\infty}\frac{(-1)^{n}x^{n}}{n^{2}}$
+  \item $\sum_{n=1}^{\infty}\frac{x^{n}}{n+\sqrt{n}}$
+  \item $\sum_{n=1}^{\infty}2^{n}\sin\frac x{3^{n}}$
+  \item $\sum_{n=1}^{\infty}3^{n^{2}}x^{n^{2}}$
+  \item $\sum_{n=1}^{\infty}n!(x+1)^{n}$
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Escribir los primeros cuatro términos del desarrollo en serie de
+potencias de $x$ de las siguientes funciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\tan x$
+  \item $e^{\cos x}$
+  \item $\ln(1+e^{x})$
+  \item $(1+x)^{x}$
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular la serie de Maclaurin de las siguientes funciones: $e^{x}$,
+$e^{x^{2}}$, $e^{-x^{2}}$, $a^{x}$ y $\sin x$ .
+
+%%%%%%%%%%%%%%%%%%%%
+\item Aprovechando las fórmulas del desarrollo en serie de potencias de las
+funciones $e^{x}$, $\sin x$, $\cos x$, $\ln(1+x)$ y $(1+x)^\alpha$, desarrollar en series
+de potencias las siguientes funciones y determinar los radios de convergencia de
+esos desarrollos:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\frac1{1-x}$;
+  \item $\sqrt{1+x}$;
+  \item $\frac1{10+x}$;
+  \item $\frac1{1+x^{2}}$;
+  \item $\cos^{2}x$;
+  \item $(1+x)e^{-x}$;
+  \item $\frac1{4-x^{4}}$;
+  \item $\frac{e^{x}-1}x$;
+  \item $\frac1{(1+x)^{2}}$;
+  \item $\arctan x$;
+  \item $\frac x{\left(1+x^{2}\right)^{2}}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Hallar la suma de la serie $\sum_{n=1}^{\infty}nx^{n}$ si $|x|<1$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Calcular el desarrollo en serie de $f(x)=\ln\frac{1+x}{1-x}$, indicando el
+  radio de convergencia.
+  \item Comprobar que, usando el desarrollo obtenido, se puede escribir al $\ln a$ como
+  una serie convergente de números racionales, siempre que sea $a\in\NN$.
+  Escriba una fórmula $\ln 5$.
+  \end{enumerate}
+
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular:
+  \begin{enumerate}
+  \item $\cos10^\circ$ con error menor que $10^{-4}$;
+  \item $\sin18^\circ$ con error menor que $10^{-3}$;
+  \item $\arctan 1/5$ con error menor que $10^{-4}$;
+  \item $\ln 5$ con error menor que $10^{-3}$;
+  \item $\sqrt{e}$ con error menor que $10^{-4}$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item En cada caso, desarollar en serie (indicando el radio de convergencia) las
+funciones $f$ y  $F(x)=\int_0^x f(t) \, dt$ y aproximar,
+  \begin{enumerate}
+  \item $\int_{0}^{1}f(x)\,\mathrm dx$ con error menor que $10^{-4}$, para
+  $f(x)=e^{-x^{2}}$;
+  \item $\int_{0}^{1/2}f(x)\,\mathrm dx$ con error menor que $10^{-3}$, para
+  $f(x)=\frac{\arctg x}{x}$;
+  \item $\int_{0}^{1}f(x)\,\mathrm dx$ con error menor que $10^{-4}$, para
+  $f(x)=\cos\sqrt{x}$. 
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Proponiendo una solución dada por una serie de potencias, integrar las
+siguientes ecuaciones diferenciales y determinar el dominio de validez de las
+soluciones obtenidas.
+  \begin{enumerate}
+  \item $y'+xy=0$, $y(0)=0$;
+  \item $y''+xy'+y=0$, $y(0)=0$, $y'(0)=1$;
+  \item $y''+y=0$, $y(0)=1$, $y'(0)=0$. ¿Cuál es la función obtenida en este caso?
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Encuentre los primeros cuatro términos no nulos del desarrollo en serie de
+potencias de las soluciones de las siguientes ecuaciones
+  \begin{enumerate}
+  \item $y''=x+y^2$, $y(0)=0$, $y'(0)=1$;
+  \item $y'=x^2y+y^3$, $y(0)=1$;
+  \item $y''=xy^2$, $y(0)=1$, $y'(0)=1$.
+  \end{enumerate}
+
+\end{enumerate}
+
+\foto{Taylor}{Brook Taylor\\1685--1731, Inglaterra}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1

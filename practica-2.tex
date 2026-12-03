@@ -1,0 +1,370 @@
+\documentclass[a4paper,oneside,fleqn]{article}
+\usepackage{practicas}
+\usepackage[latin1]{inputenc}
+
+\Materia{An\'alisis 1}
+\Cuatrimestre{Primer Cuatrimestre --- 2006}
+\Practica{2}
+
+\newcommand\RR{\mathbb{R}}
+\newcommand\QQ{\mathbb{Q}}
+\newcommand\ZZ{\mathbb{Z}}
+\newcommand\NN{\mathbb{N}}
+\newcommand\abs[1]{\left\lvert#1\right\rvert}
+\renewcommand\epsilon\varepsilon
+\newcommand\dlim{\lim\limits}
+
+\begin{document}
+\maketitle
+
+\begin{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Si $f$ tiene gráfico:
+  \begin{center}
+  \includegraphics[width=4cm]{practica-2-fig-1}
+  \end{center}
+trazar el gráfico de las funciones $g_1$, $g_2$, \dots, $g_7$, si es
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $g_1(x)=f(x-3)$;
+  \item $g_2(x)=f(2x)$;
+  \item $g_3(x)=f(x)-3$;
+  \item $g_4(x)=2f(x)$;
+  \item $g_5(x)=-f(x)$;
+  \item $g_6(x)=f(-x)$;
+  \item $g_7(x)=|f(x)|$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Esbozar el gráfico de las siguientes funciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $f_1(x)=\sin x $, 
+  \item $f_2(x)=3\sin x $, 
+  \item $f_3(x)=\sin 3x $.
+  \item $f_4(x)=\sin(x+\pi)$, 
+  \item $f_5(x)=\sin(x+2\pi)$.
+  \item $f_6(x)=\sin(x+3\pi)$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Graficar las funciones
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $f_1(x)=e^{x}$;
+  \item $f_2(x)=e^{-x}$;
+  \item $f_3(x)=-e^{x}$;
+  \item $f_4(x)=-e^{-x}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Construir las gráficas de las siguientes funciones:
+\begin{enumerate}
+\item $f:[-1,1] \to \RR$ dada por
+  \[
+  f(x) =  \begin{cases}
+            1+x, & \text{si $-1\leq x\leq0$;}\\
+            1-2x, & \text{si $0\leq x\leq1$;}
+          \end{cases} 
+  \]
+\item $f:[0,2]\to\RR$ dada por
+  \[
+  f(x) = \begin{cases}
+           x^{3}, & \text{si $0\leq x\leq1$}; \\
+           x, &  \text{si $1\leq x\leq2$.}
+         \end{cases}
+  \]
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Usando la propiedad del gráfico de funciones inversas,
+gra\-ficar la fun\-ción dada por $f(x)=\ln x$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Si $\phi(x)=\frac{x-1}{3x+5}$, escribir las expresiones $\phi(\frac{1}{x})
+  $ y $\frac{1}{\phi(x)}$.
+  \item Si $\Psi(x)=\sqrt{x^{2}+4}$, escribir las expresiones $\Psi(2x)$ y
+  $\Psi(0)$.
+  \item Si $f(x)=\ln x$ y $g(x)=x^{3}$, hallar $f(g(2))$, $f(g(x))$, $g(f(x))$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Hallar el dominio natural de las siguientes funciones:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle f_{1}(x)=\frac{1}{1+x^{2}}$
+  \item $\displaystyle f_{2}(x)=\sqrt{2+3x-x^{2}}$
+  \item $\displaystyle f_{3}(x)=\left(  1+\frac{2}{x}\right)  ^{2x}$
+  \item $\displaystyle f_{4}(x)=\frac{\ln(1+4x)}{x}$
+  \item $\displaystyle f_{5}(x)=\frac{\sin(\sqrt[3]{x-6}-\sqrt{x})}{x^{3}+8}$
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Demostrar, usando sólo la definición, que:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\lim_{x\to 1}(x-1)\sin\frac{1}{x-1}=0$;
+  \item $\displaystyle\lim_{x\to  a}\sqrt{x}=\sqrt{a}$ $(a\geq0)$;
+  \item $\displaystyle\lim_{x\to 0}\frac{x^{2}-1}{2x^{2}-x-1}=1$;
+  \item $\displaystyle\lim_{x\to 1}\frac{x^{2}-1}{2x^{2}-x-1}=\frac23$;
+  \item $\displaystyle\lim_{x\to 0^{+}}\frac{\sin\sqrt{x}}x=+\infty$;
+  \item $\displaystyle\lim_{x\to  +\infty}\frac{x^2-2}{2x^2-3}=\frac{1}{2}$;
+  \item $\displaystyle\lim_{x\to  +\infty}\frac{x^2-4}{x+6}=+\infty$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Para cada una de las siguientes funciones:
+\begingroup
+\columnsep-25pt
+\begin{multicols}{2}
+\small
+  \begin{list}{}{}
+  \item $f_{1}(x)=\frac12\sin^{2}(x)$;
+  \item $f_{2}(x) = \begin{cases}
+             x, & \text{si $x\in\QQ$;}\\
+             -x, & \text{si $x\notin\QQ$;}
+             \end{cases}$
+  \item $f_{3}(x) = \begin{cases}
+             \cos(\pi x/2), & \text{si $|x|\leq1$;}\\
+             |x-1|,  & \text{si $|x|>1$;}
+             \end{cases}$
+  \item $f_{4}(x) = [x]\sin\pi x$;
+  \item $f_{5}(x) = \begin{cases}
+             \frac{\sin x}x, & \text{si $x>0$;}\\
+             x^{2}+1, & \text{si $x\leq0$;}
+             \end{cases}$
+  \item $f_{6}(x) = \begin{cases}
+             \frac{\sin x}x, & \text{si $x<0$;}\\
+             -x^{2}+\frac52x, & \text{si $x>1$;}
+             \end{cases}$
+  \item $f_{7}(x) = x^{2}-[x^{2}]$;
+  \item $f_{8}(x) = x\arctan(\frac1x+\frac1{x-1})$;
+  \item $f_{9}(x) = \begin{cases}
+             \frac{\sin(e^{2}x)}x, & \text{si $x<0$;}\\
+             (1+2x)^{1/x}, & \text{si $0<x<1$;}\\
+             \frac{1-\sqrt{x}}{1-x}, & \text{si $x>1$;}
+             \end{cases}$
+\end{list}
+\end{multicols}
+\endgroup
+\begin{enumerate}
+  \item Calcular su dominio natural.
+  \item Estudiar la continuidad en cada punto de su dominio. En los puntos de
+  discontinuidad, indicar de qué tipo se trata.
+  \item En los puntos que no pertenezcan al dominio, definirla (si es posible) de
+  modo que resulte continua. 
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\lim_{x\to 3^{+}}\frac{[x^{2}]-[x]^{2}}{x^{2}-9}$;
+  \item $\displaystyle\lim_{x\to +\infty}x\sin x$;
+  \item $\displaystyle\lim_{x\to +\infty}\ln(x^{3}+3)-\ln(x^{2}+2)$;
+  \item $\displaystyle\lim_{x\to +\infty}\frac{e^{x}+\cos x}{e^{x} +\ln x}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Sean $n$ y $x$ tales que $n\leq x<n+1$. Mostrar que es
+    \[
+    \left(1+\frac1n\right)^{n+1}
+    >
+    \left(1+\frac1x\right)^{x}
+    >
+    \left(1+\frac1{n+1}\right)^{n}.
+    \]
+  \item Usando esto, probar que 
+    \[
+    \lim_{x\to \infty}\left(1+\frac1x\right)^{x}=e.
+    \]
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Cacular los límites:
+\begin{multicols}{2}
+  \begin{enumerate}
+  \item $\displaystyle\lim_{x\to \infty}\left(1-\frac1x\right)^{x}$;
+  \item $\displaystyle\lim_{x\to \infty}\left(\frac x{1+x}\right)^{x}$;
+  \item $\displaystyle\lim_{x\to \infty}\left(1+\frac3x\right)^{x}$;
+  \item $\displaystyle\lim_{x\to 0}\left(1+x\right)^{1/x}$;
+  \item $\displaystyle\lim_{x\to 0}\frac{\ln(1+\alpha x)}x$;
+  \item $\displaystyle\lim_{x\to 0}\left(1+x\right)^{1/\tan x}$;
+  \item $\displaystyle\lim_{x\to 0}\left(\cos x\right)^{1/x}$.
+  \end{enumerate}
+\end{multicols}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f(x)=a_{n}x^{n}+\cdots+a_{1}x+a_{0}$ y 
+$g(x)=b_{m}x^{m}+\cdots+b_{1}x+b_{0}$ polinomios de grado $n$ y $m$
+respectivamente.
+Suponiendo que $a_{n},b_{m}>0$, investigue el límite
+  \[
+  \lim_{x\to +\infty}\frac{f(x)}{g(x)}
+  \]
+cuando $n>m$, $n=m$ y $n<m$. 
+
+Analizar también los correspondientes límites cuando $x\to -\infty$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Calcular:
+\begingroup
+\columnsep-61pt % ARGHH
+\begin{multicols}{2}
+\begin{enumerate}
+\item $\displaystyle\lim_{x\to +\infty}\frac{-3x^{3}+2x-1}{2x^{3}+5}$;
+\item $\displaystyle\lim_{x\to +\infty}\frac{x^{2}+2}{5x^{3}-3x^{2}+x-9}$;
+\item $\displaystyle\lim_{x\to -\infty}\frac{-x^{5}+x^{3}-4}{-8x^{4}+6x}$;
+\item $\displaystyle\lim_{x\to +\infty}\frac{x^{m}}{x^{n}+a_{n-1}x^{n-1}+\cdots+a_{1}x+a_{0}}$.
+\end{enumerate}
+\end{multicols}
+\endgroup
+
+%%%%%%%%%%%%%%%%%%%%
+\item Si $f:\RR\to \RR$ es una función continua, entonces
+$|f|$ también es continua. ¿Vale la recíproca?
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Mostrar que existe $M\in\RR$ tal que si $x>M$,
+    \[
+    10^{-(10^{10})}x^{2}-10^{10^{10}}>10^{10^{10}}x+10^{10^{10}}.
+    \]
+  \item Encontrar el mínimo $M$ que tiene esa propiedad.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ una función continua tal que $f(x)=0\quad\forall
+x\in\QQ$.
+  \begin{enumerate}
+  \item Calcular $f(\sqrt{2})$.
+  \item Calcular $\operatorname{Im}(f)$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Hallar todas las funciones continuas $f:\RR\to\RR$ tales que
+  $f(x)^{2}-e^{x}=0$.
+  \item Demostrar que la ecuación $x2^{x}=1$ tiene al menos una raíz positiva y
+  menor o igual que $1$.
+  \item Demostrar que una función continua $f:\RR\to\RR$ tal que
+    \[
+    \lim_{x\to +\infty}f(x) =+\infty
+    \qquad\text{y}\qquad
+    \lim_{x\to -\infty}f(x)=-\infty
+    \]
+  es sobreyectiva.
+  \item Sea $f(x)=3x^{7}-4x^{6}-5x^{5}+3x^{4}-\sin x$. Calcular $\operatorname{Im}(f)$.
+  \item Probar que si $f:\RR\to\RR$ es continua y $f(x)\in\QQ$ para todo
+  $x\in\RR$, entonces debe ser constante. 
+  \item Probar que todo polinomio de grado impar tiene al menos una raíz real.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:x\in(0,+\infty)\mapsto x\sin x\in\RR$.
+  \begin{enumerate}
+  \item Probar que existen sucesiones $(x_n)_{n\in\mathbb{N}}$ e $
+  (y_n)_{n\in\mathbb{N}}$ en $\RR_{>0}$ tales que
+    \[
+    \lim_{n\to +\infty}f(x_n)=+\infty
+    \qquad\text{y}\qquad
+    \lim_{n\to +\infty} f(y_n)=-\infty.
+    \]
+  \item Probar que $\mbox{Im}(f)=\RR$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\setminus\{0\}\to\RR$ tal que cualquiera sea
+$x\in\RR\setminus\{0\}$, 
+  \[
+  f(x)=\frac{x+1}{|x|+2}\,\sin\left(\frac{\pi}{2}+\frac{1}{x}\right).
+  \]
+Mostrar que: 
+  \begin{enumerate}
+  \item $f$ es continua.
+  \item $f$ no puede extenderse a todo $\RR$ de manera que resulte allí discontinua. 
+  \item $\displaystyle\lim_{x\to +\infty} f(x)=1$,
+        $\displaystyle\lim_{x\to -\infty} f(x)=-1$ y $|f(x)|<1$.
+  \item $\operatorname{Im}(f)=(-1,1)$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f$ continua y estrictamente creciente en la semirecta $[a,+\infty)$ y
+tal que $\lim_{x\to +\infty}f(x)=M$. Probar que $\operatorname{Im}(f)=[f(a),M)$.
+
+Mostrar con un ejemplo que si sólo se pide que $f$ sea creciente,
+entonces puede ser $\operatorname{Im}(f)\neq[f(a),M)$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:(a,b)\to\RR$ estrictamente creciente y continua. Supongamos que
+además es
+  \[
+  \lim_{x\to  a^{+}}f(x)=c
+  \qquad\text{y}\qquad
+  \lim_{x\to  b^{-}}f(x)=d.
+  \]
+Mostrar que:
+  \begin{enumerate}
+  \item $\operatorname{Im}(f)=(c,d)$.
+  \item Existe $f^{-1}:(c,d)\to (a,b)$ y es continua.
+  \item $\lim_{x\to {c^{+}}}f^{-1}(x)=a$ y $\lim_{x\to {d^-}}f^{-1}(x)=b$.
+  \item Encontrar contraejemplos para las dos últimas afirmaciones si
+  $f$ no es creciente o $f$ no es continua.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:(a,b)\to\RR$ una función continua y sean $T=\sup_{x\in (a,b)}f(x)$ y
+$B=\inf_{x\in(a,b)}f(x)$. Demostrar que $(B,T)\subseteq\operatorname{Im}(f)$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $D$ un subconjunto denso en $(a,b)$ y sean $f,g:(a,b)\to\RR$ funciones
+continuas tales que $f\equiv g$ en $D$. Mostrar que $f\equiv g$ en $(a,b)$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item
+  \begin{enumerate}
+  \item Probar que existe $x\in(1,2)$ tal que $x^{3}-3x+1=0$.
+  \item Probar que existe $x\in\RR$ tal que $\cos x=x$.
+  \item Encontrar un número $r$ tal que el polinomio $x^{9}-100x^{4}+3x^{3}+12$
+  tenga al menos una raíz en el intervalo $(-r,r)$.
+  \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sean $f,g:[a,b]\to \RR$ funciones continuas que no se anulan.
+Supongamos que $|f(x)|=|g(x)|$ si $x\in[a,b]$ y que existe $x_0\in[a,b]$ tal que
+$f(x_0)=g(x_0)$. Mostrar que $f\equiv g$ en $[a,b]$.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ tal que $\operatorname{Im}(f)=[a,b]\cup[c,d] $ con
+$a<b<c<d$. ¿Es $f$ continua?
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $f:\RR\to\RR$ tal que $f(ax)=af(x)$ si $x,a\in\RR$. Mostrar que $f$ es
+continua. Más aún, describir a todas las funciones con esa propiedad.
+
+%%%%%%%%%%%%%%%%%%%%
+\item Sea $\displaystyle f(x)=\lim_{n\to +\infty}\frac{x^{n}}{1+x^{n}}$
+  \begin{enumerate}
+  \item Calcular el dominio de definición de $f$.
+  \item ¿Para qué valores de $x$ resulta $f$ continua?
+  \end{enumerate}
+
+\end{enumerate}
+
+\foto{Weierstrass}{Karl Theodor Wilhelm Weierstra\ss\\1815--1897, Alemania}
+
+\end{document}
+% vim: tw=80 fileencoding=latin1
